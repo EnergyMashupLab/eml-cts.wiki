@@ -1,1 +1,0 @@
-This is the live wiki of the project progress and status
