@@ -1,4 +1,4 @@
-# Parity Terminal Client
+# Parity Terminal Client 
 
 Parity Terminal Client is a simple console application for entering orders
 into the trading system. This version configures a Parity market as needed for this project.

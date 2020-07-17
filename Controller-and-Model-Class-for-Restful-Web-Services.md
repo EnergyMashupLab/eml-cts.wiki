@@ -1,5 +1,3 @@
-Controller and Model Class for Restful Web Services
----------------------------------
 ### **REST API**
 
 An  **API**  is an application programming interface. It is a set of rules that allow programs to talk to each other. The developer creates the API on the server and allows the client to talk to it.
