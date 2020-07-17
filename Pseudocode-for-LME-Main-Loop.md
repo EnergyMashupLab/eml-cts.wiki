@@ -1,5 +1,3 @@
-Pseudocode for LME Main Loop
-=======================
 Synthetic via RESTful POST and GET
 
 Uses only generated libraries from Parity, specifically parity.libraries.book and .market, and consumes classes from util. 

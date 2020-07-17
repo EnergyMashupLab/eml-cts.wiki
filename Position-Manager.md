@@ -1,6 +1,3 @@
-Position Manager
-======================================
-
 ## Position Manager Payload
 Stored in org.theenergymashuplab.cts.controller.payloads package, in this class all the rest call to access position manager is stored. 
 

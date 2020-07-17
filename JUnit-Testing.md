@@ -1,5 +1,3 @@
-# JUnit Testing
-
 JUnit is an open source unit testing framework for Java. It is useful for Java developers to write and run repeatable tests for small chunks of code.
 
 More in depth documentation on Spring and JUnit is available from the [Spring Testing Documentation](https://docs.spring.io/spring-framework/docs/current/spring-framework-reference/testing.html).

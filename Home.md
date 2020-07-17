@@ -4,18 +4,18 @@ Table of Contents
 -----------------
 
 <!--ts-->
-   * [Prerequisites](prerequisites)
-   * [Running the Project](running)
-   * [Logging](logging)
-   * [Testing](testing)
+   * [Prerequisites](Dependencies-and-Prerequisites)
+   * [Running the Project](Running-NIST-CTS-Agents)
+   * [Logging](Logging)
+   * [Testing](JUnit-Testing)
    * RESTful Controller Pseudocode
-       - [Local Market Agent](lma_pseudocode)
-       - [Local Market Engine](lme_pseudocode)
-       - [Transactive Energy User Agent](teua_pseudocode)
-   * [RESTful Controller Payloads](uri_structure)
-   * [Position Manager](position_manager)
-   * [Web Services](web_services)
-   * [Parity Terminal Client](https://github.com/EnergyMashupLab/eml-cts/wiki/Parity-Terminal-Client)
+       - [Local Market Agent](Pseudocode-for-LMA-Main-Loop)
+       - [Local Market Engine](Pseudocode-for-LME-Main-Loop)
+       - [Transactive Energy User Agent](Pseudocode-for-TEUA-Main-Loop)
+   * [RESTful Controller Payloads](URI-Structure-for-REST-Service-Operations)
+   * [Position Manager](Position-Manager)
+   * [Web Services](Controller-and-Model-Class-for-Restful-Web-Services)
+   * [Parity Terminal Client](Parity-Terminal-Client)
 <!--te-->
 
 Project Build Steps
@@ -23,7 +23,7 @@ Project Build Steps
 
 Most work is in the **development** branch of the repository. Any documentation work is done in the **documentation** branch. 
 
-1.  Download prequisites and tooling as needed. See [Prerequisites](prerequisites) for more information. **NOTE: If you are cloning the
+1.  Download prequisites and tooling as needed. See [Prerequisites](Dependencies-and-Prerequisites) for more information. **NOTE: If you are cloning the
     code from GitHub, you need only the Java SDKs, Spring Tool IDE, Apache
     Tomcat Server and MySQL server.** 
 
@@ -50,7 +50,7 @@ This project also uses git and Github for its version control needs. If you are 
 
 ### Running your code
 To run your code in the IDE You should have a working MySQL database locally
-with a database named **njit_cts_eml**. See the [Running documentation](running) for more information.
+with a database named **njit_cts_eml**. See the [Running documentation](Running-NIST-CTS-Agents) for more information.
 
 For more detail on creating the MySQL database. Login user (root\@localhost)
 and password are in src/main/resources/application.properties. 
@@ -63,5 +63,5 @@ This will start your tomcat server automatically.
 
 ### Testing
 
-See [Testing documentation](testing) for details.
+See [Testing documentation](JUnit-Testing) for details.
 

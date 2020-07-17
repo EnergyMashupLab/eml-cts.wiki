@@ -1,5 +1,3 @@
-URI Structure for REST service operations
-=====================================
 POST operations have a RequestBody (the message that is POSTed to the listed URI) and a ResponseBody (the message body that is returned to the actor doing the POST).
 This provides the standard Energy Interoperation messages - a POST RequestBody contains an EiCreateTender, while the POST ResponseBody contains the correlated EiCreatedTender.
 

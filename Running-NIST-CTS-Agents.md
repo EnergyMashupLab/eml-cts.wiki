@@ -1,5 +1,3 @@
-Running NIST CTS Agents
-------------------------------
 ### Importing Maven Projects from Git into Eclipse
 #### Step 1: 
 

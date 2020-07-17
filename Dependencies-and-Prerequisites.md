@@ -1,6 +1,3 @@
-Dependencies and Prerequisites
-================================
-
 ### Summary of Prerequisites: 
 * [Java 8 JDK](#java-jdk)
 * [Spring Tools 4](#spring-tools-4)

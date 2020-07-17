@@ -1,6 +1,3 @@
-Logging
-====================
-
 Please note that Log4j 2 functions are included through the Spring Boot Starter for Log4j 2, *spring-boot-starter-log4j2*. This project will continue using that version until we need to update either Log4j 2 or Spring Boot.
 
 The Apache Log4j 2 2.11.2 library is used for logging. This version was published February 2019, and is available in the [Maven Central Repository](https://search.maven.org/) in [log4j-core 2.11.2](https://mvnrepository.com/artifact/org.apache.logging.log4j/log4j-core/2.11.2) and [log4j-api 2.11.2](https://mvnrepository.com/artifact/org.apache.logging.log4j/log4j-api/2.11.2). The base library is available at the [Apache Log4j 2 archives](https://archive.apache.org/dist/logging/log4j/2.11.2/)

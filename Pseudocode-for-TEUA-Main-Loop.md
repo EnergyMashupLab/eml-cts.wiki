@@ -1,5 +1,3 @@
-Pseudocode for TEUA Main Loop
-=======================
 Synthetic via RESTful POST and GET
 
 ### Logical Description 
