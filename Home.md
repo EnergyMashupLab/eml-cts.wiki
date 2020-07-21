@@ -21,7 +21,7 @@ Table of Contents
 Project Build Steps
 -------------------
 
-Most work is in the **development** branch of the repository. Any documentation work is done in the **documentation** branch. 
+Most work is in the **dev** branch of the repository. Any documentation work is done in a **doc** branch. 
 
 1.  Download prequisites and tooling as needed. See [Prerequisites](Dependencies-and-Prerequisites) for more information. **NOTE: If you are cloning the
     code from GitHub, you need only the Java SDKs, Spring Tool IDE, Apache
