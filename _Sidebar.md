@@ -14,6 +14,7 @@ Running the Project
   * [Dependencies and Prerequisites](https://github.com/EnergyMashupLab/eml-cts/wiki/Dependencies-and-Prerequisites)
   * [Running the Project](https://github.com/EnergyMashupLab/eml-cts/wiki/Running-NIST-CTS-Agents)
   * [Parity Terminal Client](https://github.com/EnergyMashupLab/eml-cts/wiki/Parity-Terminal-Client)
+  * [Project Build Steps](https://github.com/EnergyMashupLab/eml-cts/wiki/Project-Build-Steps)
 
 General Tech Guides
   * [JUnit Testing](https://github.com/EnergyMashupLab/eml-cts/wiki/JUnit-Testing)
