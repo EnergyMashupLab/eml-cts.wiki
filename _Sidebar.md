@@ -8,6 +8,7 @@ Code Documentation
        - [Transactive Energy User Agent](Pseudocode-for-TEUA-Main-Loop)
   * [RESTful Controller Payloads](URI-Structure-for-REST-Service-Operations)
   * [Position Manager](Position-Manager)
+  * [Time in CTS](Time-in-Cts)
   * [UML and Java Classes](https://github.com/EnergyMashupLab/eml-cts/wiki/UML-and-Java-Classes)
 
 Running the Project 
