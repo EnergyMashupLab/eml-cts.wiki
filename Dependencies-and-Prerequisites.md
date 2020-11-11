@@ -10,21 +10,28 @@
 --------------------
 Download the appropriate installer for your operating system from the [Java 8 download page.](https://www.oracle.com/java/technologies/javase/javase-jdk8-downloads.html)
 
+**NOTE: Java 8 is end-of-life and requires an Oracle account login to download.**
+
 ### Windows Installation 
 
 The preferred Windows installer is **jdk-8u251-windows-x64_bin.exe**.
 
-#### Creating PATH Enviroment Variable 
+#### Creating PATH Environment Variable 
 
 1. Go to the **Control Panel** and then **System**.
 
-2. Enter **Advanced** and then **Enviroment Variables**.
+2. Enter **Advanced** and then **Environment Variables**.
 
 3. Add the location of the bin folder to the **PATH** variable in **System Variables**. This location will typically look like this:
 ```
 C:\Program Files\Java\jdk1.8.0_251\bin
-
 ```
+
+### Linux installation
+
+The preferred Linux archive is **jdk-8u271-linux-x64.tar.gz**
+
+Unpack .tar.gz file in desired directory. The recommended location is `/usr/lib/jvm/`
 
 <a id="spring-tools-4"></a>Spring Tools 4
 --------------------
@@ -42,7 +49,7 @@ Importing the generated folder into Spring Tools 4 will give you the proper conf
 ---------------------
 This project requires **MySQL 5.1 or later**. 
 
-You can download the appropriate installer for your operating system from [mysql.com/downloads](https://dev.mysql.com/downloads/installer/). There are two installlers on the download page. For this project it is recommended you download **mysql-installer-community-8.0.19.0**.
+You can download the appropriate installer for your operating system from [mysql.com/downloads](https://dev.mysql.com/downloads/installer/). There are two installers on the download page. For this project it is recommended you download **mysql-installer-community-8.0.19.0**.
 
 You will need to login to an Oracle account or create a new Oracle account to begin the download. 
 
