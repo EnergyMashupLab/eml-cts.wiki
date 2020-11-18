@@ -27,11 +27,25 @@ The preferred Windows installer is **jdk-8u251-windows-x64_bin.exe**.
 C:\Program Files\Java\jdk1.8.0_251\bin
 ```
 
-### Linux installation
+### Linux installation (Ubuntu recommended)
 
 The preferred Linux archive is **jdk-8u271-linux-x64.tar.gz**
 
 Unpack .tar.gz file in desired directory. The recommended location is `/usr/lib/jvm/`
+
+#### Set JAVA_HOME and PATH
+
+First set your JAVA_HOME variable with the following command:
+
+`export JAVA_HOME=/usr/lib/jvm/[java folder here]`
+
+Then test with `echo $JAVA_HOME` to ensure the correct path was inserted.
+
+Finally, edit the PATH variable with the command:
+
+`export PATH=$PATH:$JAVA_HOME/bin`
+
+Test with `echo $PATH` and you should see multiple directory locations separated by a ":", with one of them now being the Java bin directory.
 
 <a id="spring-tools-4"></a>Spring Tools 4
 --------------------
