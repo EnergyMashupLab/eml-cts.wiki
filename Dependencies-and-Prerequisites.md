@@ -27,7 +27,7 @@ The preferred Windows installer is **jdk-8u251-windows-x64_bin.exe**.
 C:\Program Files\Java\jdk1.8.0_251\bin
 ```
 
-### Linux installation (Ubuntu recommended)
+### Linux installation (Debian/Ubuntu)
 
 The preferred Linux archive is **jdk-8u271-linux-x64.tar.gz**
 
@@ -78,7 +78,11 @@ When creating the MySQL database, the user is **root@localhost** and the passwor
 
 ### MacOS Installation
 
-MySQL Workbench may require a MacOS system update. 
+MySQL Workbench may require a MacOS system update.
+
+### Linux Installation (Debian/Ubuntu)
+
+For Linux, it is recommended you install through the MySQL APT Repository. You can learn how to use the repository [HERE](https://dev.mysql.com/doc/mysql-apt-repo-quick-guide/en/) if needed.
 
 <a id="apache-tomcat"></a>Apache Tomcat 9
 ----------------------
