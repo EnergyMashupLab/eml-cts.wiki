@@ -10,7 +10,7 @@
 --------------------
 Download the appropriate installer for your operating system from the [Java 8 download page.](https://www.oracle.com/java/technologies/javase/javase-jdk8-downloads.html)
 
-**NOTE: Java 8 is end-of-life and requires an Oracle account login to download.**
+**NOTE: Java 8 is end-of-life and requires an Oracle account login to download. We plan to move to Java 11 by early 2021.**
 
 ### Windows Installation 
 
