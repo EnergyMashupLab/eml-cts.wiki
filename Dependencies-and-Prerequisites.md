@@ -35,13 +35,13 @@ Unpack .tar.gz file in desired directory. The recommended location is `/usr/lib/
 
 #### Set JAVA_HOME and PATH
 
-First set your JAVA_HOME variable with the following command:
+1. Set your JAVA_HOME variable with the following command:
 
 `export JAVA_HOME=/usr/lib/jvm/[java folder here]`
 
 Then test with `echo $JAVA_HOME` to ensure the correct path was inserted.
 
-Finally, edit the PATH variable with the command:
+2. Edit the PATH variable with the command:
 
 `export PATH=$PATH:$JAVA_HOME/bin`
 
