@@ -1,18 +1,33 @@
-Step 1: SbeTool documentation & helpful information
-SBE version: v1-0-STANDARD
-real-logic simple-binary-encoding github: https://github.com/real-logic/simple-binary-encoding
-real-logic SBE tool: https://search.maven.org/artifact/uk.co.real-logic/sbe-tool/1.20.3/pom The SBE tool is a command line utility that can be used to generate codecs and validate message declaration schemas. The tool is written in Java and can run as an executable JAR file.
+**Step 1: SbeTool documentation & helpful information**
+* SBE version: v1-0-STANDARD
+* real-logic simple-binary-encoding github: https://github.com/real-logic/simple-binary-encoding
+* real-logic SBE tool: https://search.maven.org/artifact/uk.co.real-logic/sbe-tool/1.20.3/pom The SBE tool is a command line utility that can be used to generate codecs and validate message declaration schemas. The tool is written in Java and can run as an executable JAR file.
 
-Step 2:  Running the SbeTool
-Find and download XML schema for use in running the SbeTool.
-(SBE uses an XML schema to specify messages, headers, and other elements. The system is typed and users can create new types from primitives. An example schema can be found here.
-Command: java -jar sbe-all-${SBE_LIB_VERSION}.jar <message-declarations-file.xml>
+**Step 2:  Running the SbeTool**
+Find and download the appropriate XML schema for use in running the SbeTool.
+(SBE uses an XML schema to specify messages, headers, and other elements. The system is typed and users can create new types from primitives. An example schema can be found here.)
+Command:
+java -jar sbe-all-${SBE_LIB_VERSION}.jar <message-declarations-file.xml>
 $ java -jar sbe-all-1.20.3.jar MarketCreateTenderPayload.xml
-
-Step 3: 
+Step 3: SbeTool Output
 Running the SbeTool will create the appropriate Java source files. These files represent the types and messages declared in the schema.
-
-Step 4:
-Warning: You may encounter errors related to the package declaration. On top of each of the generated fil
+You may also find the generated files in eml-cts/complete/src/main/resources/baseline/
+Step 4: Baseline Package Error Handling
+Warning: You may encounter errors related to the package declaration. One of the fist lines in each of the generated files is the baseline package declaration: package baseline;
+Commenting out this line in each generated file should fix the package related errors.
+Step 5: Validating the SbeTool
+To validate the SbeTool, write the directBuffer.byteBuffer() to a text file.
+ In Windows, use the command Format-Hex on the text file to view the encoded message in hex format.
+In Linux, the command hexdump can be used.
  
+Other SBE links:
+real-logic simple-binary-encoding examples: https://github.com/real-logic/simple-binary-encoding/tree/master/sbe-samples/src/main/java/uk/co/real_logic/sbe/examples
+ 
+Simple-binary-encoding:
+https://www.javacodegeeks.com/2014/05/simple-binary-encoding.html
+	
+5 Simple Binary Encoding gotchas: https://medium.com/@tommyqq/5-simple-binary-encoding-gotchas-83d77de7bf4f
+ 
+
+
 
