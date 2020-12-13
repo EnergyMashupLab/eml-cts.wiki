@@ -9,7 +9,8 @@ Code Documentation
   * [RESTful Controller Payloads](URI-Structure-for-REST-Service-Operations)
   * [Position Manager](Position-Manager)
   * [Time in CTS](Time-in-Cts)
-  * [UML and Java Classes](https://github.com/EnergyMashupLab/eml-cts/wiki/UML-and-Java-Classes)
+  * [UML and Java Classes](https://github.com/EnergyMashupLab/eml-cts/wiki/UML-and-Java-Classes) 
+  * [Simpe Binary Encoding (SBE)](https://github.com/EnergyMashupLab/eml-cts/wiki/Simple-Binary-Encoding-(SBE))
 
 Running the Project 
   * [Dependencies and Prerequisites](https://github.com/EnergyMashupLab/eml-cts/wiki/Dependencies-and-Prerequisites)
