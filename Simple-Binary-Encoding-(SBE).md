@@ -6,7 +6,7 @@
 **Step 2:  Running the SbeTool**
 * Find and download the appropriate XML schema for use in running the SbeTool.
 * (SBE uses an XML schema to specify messages, headers, and other elements. The system is typed and users can create new types from primitives. An example schema can be found here.)
-* Command:
+* Command:<br/>
 java -jar sbe-all-${SBE_LIB_VERSION}.jar <message-declarations-file.xml> <br/>
 $ java -jar sbe-all-1.20.3.jar MarketCreateTenderPayload.xml
 
