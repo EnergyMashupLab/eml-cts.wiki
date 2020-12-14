@@ -1,7 +1,7 @@
 **Step 1: SbeTool documentation & helpful information**
 * SBE version: v1-0-STANDARD
-* real-logic simple-binary-encoding github: https://github.com/real-logic/simple-binary-encoding
-* real-logic SBE tool: https://search.maven.org/artifact/uk.co.real-logic/sbe-tool/1.20.3/pom The SBE tool is a command line utility that can be used to generate codecs and validate message declaration schemas. The tool is written in Java and can run as an executable JAR file.
+* real-logic simple-binary-encoding github: [LINK](https://github.com/real-logic/simple-binary-encoding)
+* real-logic SBE tool: [LINK](https://search.maven.org/artifact/uk.co.real-logic/sbe-tool/1.20.3/pom) The SBE tool is a command line utility that can be used to generate codecs and validate message declaration schemas. The tool is written in Java and can run as an executable JAR file.
 
 **Step 2:  Running the SbeTool**
 * Find and download the appropriate XML schema for use in running the SbeTool.
