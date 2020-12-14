@@ -1,4 +1,4 @@
-This demo is for the experimental dev-docker branch.
+This demo is for the experimental dev-docker branch. This will run the parity system .jar inside of a Docker Container to demonstrate the flexible deployment provided by Docker containers.
 
 ### What you need to replicate the demo
 * Ubuntu 20.04 LTS (run locally or on VirtualBox 6.1.16 r140961)
