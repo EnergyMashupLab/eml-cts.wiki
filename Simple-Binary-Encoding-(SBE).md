@@ -5,10 +5,10 @@
 
 **Step 2:  Running the SbeTool**
 * Find and download the appropriate XML schema for use in running the SbeTool.
-Link to SBE message schema: [Link](https://drive.google.com/file/d/1-nhrC92iTcV84lJpFLXT8oZgjRc1fYqV/view?usp=sharing).
-* (SBE uses an XML schema to specify messages, headers, and other elements. The system is typed and users can create new types from primitives. An example schema can be found at [here](https://github.com/real-logic/simple-binary-encoding/blob/master/sbe-samples/src/main/resources/example-schema.xml)).
+Link to SBE message schema: [MarketSbePayloads.xml](docs/MarketSbePayloads).
+* (SBE uses an XML schema to specify messages, headers, and other elements. The system is typed and users can create new types from primitives. An example schema can be found [here](https://github.com/real-logic/simple-binary-encoding/blob/master/sbe-samples/src/main/resources/example-schema.xml)).
 * Command:<br/>
-$ java -jar sbe-all-1.20.3.jar MarketCreateTenderPayload.xml
+$ java -jar sbe-all-1.20.3.jar MarketSbePayloads.xml
 
 **Step 3: SbeTool Output**
 * Running the SbeTool will create the appropriate Java source files. These files represent the types and messages declared in the schema.
