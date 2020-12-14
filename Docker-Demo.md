@@ -1,11 +1,11 @@
 This demo is for the experimental dev-docker branch.
 
 ### What you need to replicate the demo
-Ubuntu 20.04 LTS (run locally or on VirtualBox 6.1.16 r140961)
-Linux x64 Compressed Archive for Java 1.8.0_271 (jdk-8u271-linux-x64.tar.gz)
-Docker Engine client and server version 19.03.13 for linux/amd64
-Mysql  Ver 8.0.22 for Linux on x86_64 (MySQL Community Server - GPL)
-Postman v7.36.0 for Linux
+* Ubuntu 20.04 LTS (run locally or on VirtualBox 6.1.16 r140961)
+* Linux x64 Compressed Archive for Java 1.8.0_271 (jdk-8u271-linux-x64.tar.gz)
+* Docker Engine client and server version 19.03.13 for linux/amd64
+* Mysql  Ver 8.0.22 for Linux on x86_64 (MySQL Community Server - GPL)
+* Postman v7.36.0 for Linux
 
 ### Setup Prerequisites
 
