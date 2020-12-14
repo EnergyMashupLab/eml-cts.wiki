@@ -1,12 +1,12 @@
 **Step 1: SbeTool documentation & helpful information**
-* SBE version: v1-0-STANDARD
-* real-logic simple-binary-encoding github: [Link](https://github.com/real-logic/simple-binary-encoding)
+* SBE version: v1-0-STANDARD.
+* real-logic simple-binary-encoding github: [Link](https://github.com/real-logic/simple-binary-encoding).
 * real-logic SBE tool: [Link](https://search.maven.org/artifact/uk.co.real-logic/sbe-tool/1.20.3/pom) The SBE tool is a command line utility that can be used to generate codecs and validate message declaration schemas. The tool is written in Java and can run as an executable JAR file.
 
 **Step 2:  Running the SbeTool**
 * Find and download the appropriate XML schema for use in running the SbeTool.
 Link to SBE message schema: [Link](https://drive.google.com/file/d/1-nhrC92iTcV84lJpFLXT8oZgjRc1fYqV/view?usp=sharing)
-* (SBE uses an XML schema to specify messages, headers, and other elements. The system is typed and users can create new types from primitives. An example schema can be found at [here](https://github.com/real-logic/simple-binary-encoding/blob/master/sbe-samples/src/main/resources/example-schema.xml))
+* (SBE uses an XML schema to specify messages, headers, and other elements. The system is typed and users can create new types from primitives. An example schema can be found at [here](https://github.com/real-logic/simple-binary-encoding/blob/master/sbe-samples/src/main/resources/example-schema.xml)).
 * Command:<br/>
 $ java -jar sbe-all-1.20.3.jar MarketCreateTenderPayload.xml
 
@@ -24,9 +24,9 @@ $ java -jar sbe-all-1.20.3.jar MarketCreateTenderPayload.xml
 * In Linux, the command hexdump can be used.
  
 **Other SBE links:**
-* real-logic simple-binary-encoding examples: [Link](https://github.com/real-logic/simple-binary-encoding/tree/master/sbe-samples/src/main/java/uk/co/real_logic/sbe/examples)
-* Simple-binary-encoding: [Link](https://www.javacodegeeks.com/2014/05/simple-binary-encoding.html)
-* 5 Simple Binary Encoding gotchas: [Link](https://medium.com/@tommyqq/5-simple-binary-encoding-gotchas-83d77de7bf4f)
+* real-logic simple-binary-encoding examples: [Link](https://github.com/real-logic/simple-binary-encoding/tree/master/sbe-samples/src/main/java/uk/co/real_logic/sbe/examples).
+* Simple-binary-encoding: [Link](https://www.javacodegeeks.com/2014/05/simple-binary-encoding.html).
+* 5 Simple Binary Encoding gotchas: [Link](https://medium.com/@tommyqq/5-simple-binary-encoding-gotchas-83d77de7bf4f).
 
 
 
