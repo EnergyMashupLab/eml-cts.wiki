@@ -1,6 +1,7 @@
-Most work is in the **dev** branch of the repository. Any documentation work is done in a **doc** branch. 
+The EML-CTS repository holds a number of branches.
+Most work is in the **dev** branch (or branches copied from dev) of the repository. Any documentation work is done in a **doc** branch. 
 
-1.  Download prequisites and tooling as needed. See [Prerequisites](Dependencies-and-Prerequisites) for more information. **NOTE: If you are cloning the
+1.  Download the prequisites and tooling as needed. See [Prerequisites](Dependencies-and-Prerequisites) for more information. **NOTE: If you are cloning the
     code from GitHub, you need only the Java SDKs, Spring Tool IDE, Apache
     Tomcat Server and MySQL server.** 
 
