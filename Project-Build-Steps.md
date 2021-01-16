@@ -9,25 +9,25 @@ Most work is in the **dev** branch of the repository. Any documentation work is 
 3.  Clone the current project into your local machine. Checkout may require the
     **-f** flag. (Substitute the repository you're working with as necessary)
 ```
-git clone https://github.com/EnergyMashupLab/NIST-CTS-Agents  
-git checkout development  
-git pull origin development
+git clone https://github.com/EnergyMashupLab/eml-cts 
+git checkout dev  
+git pull origin dev
 ```
 
-4.  Import the project into your SpringTool IDE
+4.  Import the project into your Spring Tool Suite (or other) IDE using Maven with smart import
 
 5.  Select options from the popup menu from right-clicking the project to build
     the project
 
 ## Additional Information
 
-NIST-CTS-Agents uses Spring Tools 4 and Maven for enterprise tools. The [Maven Users Centre](https://maven.apache.org/users/index.html) provides documentation and tutorials on how to use Maven in a development setting.
+EML-CTS uses Spring Tool Suite 4 and Maven for development and build tools. The [Maven Users Centre](https://maven.apache.org/users/index.html) provides documentation and tutorials on how to use Maven in a development setting.
 
-This project also uses git and Github for its version control needs. If you are unfamiliar with git, tutorials and a cheat sheet can be found at [https://www.atlassian.com/git/tutorials](https://www.atlassian.com/git/tutorials/atlassian-git-cheatsheet)
+This project uses git and Github for its version control needs. If you are not familiar with git, tutorials and a cheat sheet can be found at [https://www.atlassian.com/git/tutorials](https://www.atlassian.com/git/tutorials/atlassian-git-cheatsheet)
 
 ### Running your code
 To run your code in the IDE You should have a working MySQL database locally
-with a database named **njit_cts_eml**. See the [Running documentation](Running-NIST-CTS-Agents) for more information.
+with a database named **njit_cts_eml**. See the [Running documentation](Running-EML-CTS) for more information.
 
 For more detail on creating the MySQL database. Login user (root\@localhost)
 and password are in src/main/resources/application.properties. 
