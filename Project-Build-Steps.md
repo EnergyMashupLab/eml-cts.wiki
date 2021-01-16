@@ -20,7 +20,7 @@ git checkout dev
 git pull origin dev   # should be up to date already
 ```
 
-4.  Import the project into your Spring Tool Suite (or other) IDE using "Import Projects" then selecting Git then "Projects from Git (with smart import)" then "Existing local repository"
+4.  Import the project into your Spring Tool Suite (or other) IDE using "Import Projects" then selecting Git then "Projects from Git (with smart import)" then "Existing local repository". When the repository has been imported, choose the *complete* sub-repository.
 
 5.  Select options from the popup menu from right-clicking the project to build
     the project
