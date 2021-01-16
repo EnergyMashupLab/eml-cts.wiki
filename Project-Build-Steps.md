@@ -8,14 +8,19 @@ Most work is in the **dev** branch (or branches copied from dev) of the reposito
 2.  Install the MySQL Server on your machine
 
 3.  Clone the current project into your local machine. Checkout may require the
-    **-f** flag. (Substitute the repository you're working with as necessary)
+    **-f** flag. (Substitute the repository you're working with as necessary).
+
+*Note* that Spring Tool Suite can import from Github; these instructions allow you to maintain your own local visible git repository  
 ```
+mkdir MYREPOSITORY
+cd MYREPOSITORY
 git clone https://github.com/EnergyMashupLab/eml-cts 
+cd complete  # the repository is down one level
 git checkout dev  
-git pull origin dev
+git pull origin dev   # should be up to date already
 ```
 
-4.  Import the project into your Spring Tool Suite (or other) IDE using Maven with smart import
+4.  Import the project into your Spring Tool Suite (or other) IDE using "Import Projects" then selecting Git then "Projects from Git (with smart import)" then "Existing local repository"
 
 5.  Select options from the popup menu from right-clicking the project to build
     the project
