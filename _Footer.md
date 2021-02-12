@@ -3,7 +3,7 @@ This wiki holds documentation for coding and running EML-CTS. See the sidebar fo
 Selected pages for introduction to the project:
 
 Code Documentation 
-  * Actor Pseudocode
+  * [Actor Pseudocode](EML-CTS-Actor-Pseudocode)
        - [Local Market Agent](Pseudocode-for-LMA-Main-Loop)
        - [Local Market Manager](Pseudocode-for-LMM-Main-Loop)
        - [Transactive Energy User Agent](Pseudocode-for-TEUA-Main-Loop)
