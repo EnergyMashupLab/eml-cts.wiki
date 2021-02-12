@@ -3,7 +3,8 @@
 
 Select the folder where you want to create the local storage (on your local machine), right click and select &#39;Git Bash Here&#39;.
 
-![](pictures/step1.png)
+![](pictures/step1.png). 
+**NOTE** that these are Windows instructions; in Unix/Linux/MacOS simply create a local directory in your top level.
 
 #### Step 2: 
 
@@ -37,7 +38,7 @@ You will get a Build success message in the console. *Note that the Build button
 
 ![](pictures/step5.png)
 
-#### Step 7: Configuring Tomcat Server 
+#### Step 7: Configuring Tomcat Server (may not be necessary - skip to Step 10)
 
 Detailed notes at [this site](https://professionalhacker.in/how-to-install-tomcat-on-mac/)
 
