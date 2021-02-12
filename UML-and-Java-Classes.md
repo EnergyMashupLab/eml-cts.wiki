@@ -33,6 +33,7 @@ These figures are from The Energy Mashup Lab's [Common Transactive Services Spec
 
 EiTender is part of a message payload that describes a *tender*, or an offer to buy or sell.
 ![EiTender](pictures/EiTender.png =250x)
+<img src="pictures/EiTender.png" alt="EiTender} widthj="250">
 
 EiTransaction is part of a message payload that describes a *transaction*, or a notice that two tenders have matched in the market:
 ![EiTransaction](pictures/EiTransaction.png) 
