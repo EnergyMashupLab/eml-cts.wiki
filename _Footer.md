@@ -1,4 +1,4 @@
-This wiki holds documentation for coding and running EML-CTS. See the sidebar for specific files.
+This wiki holds documentation for coding and running EML-CTS. See the sidebar for detailed topics.
 
 Selected pages for introduction to the project:
 
