@@ -66,6 +66,10 @@ Example:
 
 Path variables are variables in the request URL and annotated with &quot;[@PathVariable](https://javarevisited.blogspot.com/2017/10/differences-between-requestparam-and-pathvariable-annotations-spring-mvc.html#axzz5jtleVQXB)&quot;. The request mappings are straightforward **, the actual ** _value_ ** of the mapping as well as the HTTP method, determine the target method for the request.**  @_RequestBody_ will bind the parameters of the method to the body of the HTTP request, whereas _@ResponseBody_ does the same for the response and return type.
 
+### **OBSOLETE**
+
+**The following text describes an obsolete version of the code; as of Spring 2020 we no longer use the database tables as described. The only MySQL table is for Positions. This text is retained to show access and addressing techniques**
+
 Now, you can get all the tenders by going to the following URL in Postman:
 
 [http://localhost:8080/tenders/allTenders](http://localhost:8080/tenders/allTenders)
