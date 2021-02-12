@@ -1,10 +1,7 @@
 [Home](https://github.com/EnergyMashupLab/eml-cts/wiki)
 
 Code Documentation 
-  * [Actor Pseudocode](EML-CTS-Actor-Pseudocode)
-       - [Local Market Agent](Pseudocode-for-LMA-Main-Loop)
-       - [Local Market Manager](Pseudocode-for-LMM-Main-Loop)
-       - [Transactive Energy User Agent](Pseudocode-for-TEUA-Main-Loop)
+  * [Actor Pseudocode](EML-CTS-Actor-Pseudocode) - LMA, LMM, TEUA
   * [RESTful Controller Payloads](URI-Structure-for-REST-Service-Operations)
   * [Position Manager](Position-Manager)
   * [Logging](Logging)
