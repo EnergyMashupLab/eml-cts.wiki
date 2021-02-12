@@ -1,6 +1,4 @@
-Welcome to the EML-CTS Wiki! 
-
-These are selected pages for introduction to the project. Details are in the sidebar. 
+These are selected pages for introduction to the EML-CTS project. A more detailed table of contents is in the sidebar. 
 
 Code Documentation 
   * [Actor Pseudocode](EML-CTS-Actor-Pseudocode)
