@@ -8,7 +8,7 @@ Pseudocode for TEUA Main Loop
     2. Build *EiCreateTender* payload <br />
     3. Send *EiCreateTender* to LMA<br />
     4. Wait to receive *EiCreatedTender* <br />
-    5. Receive *EiCreateTransaction* from LME, construct *ClientCreateTransaction* and send to Client<br />
+    5. Receive *EiCreateTransaction* from LMM via LMA, construct *ClientCreateTransaction* and send to Client<br />
     6. Respond to the *EiCreateTransaction* with *EiCreatedTransaction*
 </code></pre><br />
 
