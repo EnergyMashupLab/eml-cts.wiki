@@ -1,6 +1,6 @@
 These are selected pages for introduction to the EML-CTS project. A more detailed table of contents is in the sidebar. 
 
-Code Documentation 
+Understanding the Code
   * [Actor Pseudocode](EML-CTS-Actor-Pseudocode)
   * [Message Payloads](URI-Structure-for-REST-Service-Operations)
   * [Position Manager](Position-Manager)
