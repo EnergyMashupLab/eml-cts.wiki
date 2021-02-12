@@ -1,4 +1,4 @@
-Pseudocode for LME Main Loop
+Pseudocode for LMM Main Loop
 =======================
 
 Integration with the [ParityTrading](https://github.com/paritytrading/parity) market is done through hooks inserted in the Parity *Terminal Client*, to which the LMM is connected with sockets.
