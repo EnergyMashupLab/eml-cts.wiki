@@ -4,7 +4,7 @@ Code Documentation
   * [Logging](Logging)
   * RESTful Controller Pseudocode
        - [Local Market Agent](Pseudocode-for-LMA-Main-Loop)
-       - [Local Market Engine](Pseudocode-for-LME-Main-Loop)
+       - [Local Market Manager](Pseudocode-for-LMM-Main-Loop)
        - [Transactive Energy User Agent](Pseudocode-for-TEUA-Main-Loop)
   * [RESTful Controller Payloads](URI-Structure-for-REST-Service-Operations)
   * [Position Manager](Position-Manager)
