@@ -2,7 +2,7 @@
 
 Code Documentation 
 
-  * RESTful Controller Pseudocode
+  * Actor Pseudocode
        - [Local Market Agent](Pseudocode-for-LMA-Main-Loop)
        - [Local Market Manager](Pseudocode-for-LMM-Main-Loop)
        - [Transactive Energy User Agent](Pseudocode-for-TEUA-Main-Loop)
