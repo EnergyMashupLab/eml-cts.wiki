@@ -1,8 +1,7 @@
 [Home](https://github.com/EnergyMashupLab/eml-cts/wiki)
 
 Code Documentation 
-
-  * Actor Pseudocode
+  * [Actor Pseudocode](EML-CTS-Actor-Pseudocode)
        - [Local Market Agent](Pseudocode-for-LMA-Main-Loop)
        - [Local Market Manager](Pseudocode-for-LMM-Main-Loop)
        - [Transactive Energy User Agent](Pseudocode-for-TEUA-Main-Loop)
