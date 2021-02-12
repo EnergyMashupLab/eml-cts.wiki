@@ -32,9 +32,7 @@ For the development of this project we have been informed by the standards' UML 
 These figures are from The Energy Mashup Lab's [Common Transactive Services Specification](https://www.theenergymashuplab.org/s/cts-1-0-draft-20201130.pdf) We show the EiTender and EiTransaction classes. They are simplified and profiled from the base standard models as shown in the next section.
 
 EiTender is part of a message payload that describes a *tender*, or an offer to buy or sell.
-![EiTender](pictures/EiTender.png)
-
-<img src="pictures/EiTender.png" alt="EiTender} width="250">
+![EiTender](pictures/EiTender.png{:height="36px" width="36px"})
 
 EiTransaction is part of a message payload that describes a *transaction*, or a notice that two tenders have matched in the market:
 ![EiTransaction](pictures/EiTransaction.png) 
