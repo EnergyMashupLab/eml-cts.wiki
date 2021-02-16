@@ -9,7 +9,7 @@ Code Documentation
   * [UML and Java Classes](https://github.com/EnergyMashupLab/eml-cts/wiki/UML-and-Java-Classes) 
   * [Simple Binary Encoding (SBE)](https://github.com/EnergyMashupLab/eml-cts/wiki/Simple-Binary-Encoding-(SBE))
 
-Running the Project 
+Building and Running the Project 
   * [Dependencies and Prerequisites](https://github.com/EnergyMashupLab/eml-cts/wiki/Dependencies-and-Prerequisites)
   * [Running the Project](https://github.com/EnergyMashupLab/eml-cts/wiki/Running-EML-CTS)
   * [Parity Terminal Client](https://github.com/EnergyMashupLab/eml-cts/wiki/Parity-Terminal-Client)
