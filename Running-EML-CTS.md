@@ -68,16 +68,17 @@ If you are not using this enviroment, you may have to create the database and sc
 
 **Manual Database Initialization:**
 
-1. In MySql Workbench, create a new user "eml" with the password "capstone123".
+1. In MySql Workbench, create a new user *eml* with the password *capstone@123*.
 2. Create a new "Schema" (database show with the disk icon) called *nist_cts_eml*
-3. Give user *capstone* permission to access *nist_cts_eml* from localhost
+3. Give user *eml* permission to access *nist_cts_eml* from localhost
 4. Remember to apply all changes and refresh the *nist_cts_eml* schema.
-5. Run the project application in SpringToolSuite
+5. Run the project application in SpringToolSuite4
 6. In MySql Workbench, refresh all for the schema *nist_cts_eml*.
 
-Instructions for the creation using the command line are as follows. Remember that semicolon is the terminator for mysql commands, not a separator.
+Instructions for the creation using the command line are as follows. The MySQL root password was set on initialization. 
+Remember that semicolon is the terminator for mysql commands, not a separator.
 
- *NOTE: user name is set as eml@localhost and the password is set as capstone123.*
+ NOTE: These instructions set user name to *eml@localhost* and eml@localhost's password to *capstone@123* as above
 
 ```
     mysql --user=root --password 
