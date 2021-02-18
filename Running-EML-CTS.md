@@ -83,8 +83,8 @@ Remember that semicolon is the terminator for mysql commands, not a separator.
 ```
     mysql --user=root --password 
     create database nist_cts_eml;
-    create user capstone@localhost identified by "";
-    grant all on nts_cts_eml.* to capstone@localhost;
+    create user eml@localhost identified by "";
+    grant all on nts_cts_eml.* to eml@localhost;
 ```
 
 #### Step 11:
