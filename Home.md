@@ -14,3 +14,4 @@ Building and Running the Project
   * [Running the Project](https://github.com/EnergyMashupLab/eml-cts/wiki/Running-EML-CTS)
   * [Parity Terminal Client](https://github.com/EnergyMashupLab/eml-cts/wiki/Parity-Terminal-Client)
   * [Project Build Steps](https://github.com/EnergyMashupLab/eml-cts/wiki/Project-Build-Steps)
+  * [In Case of Difficulty](https://github.com/EnergyMashupLab/eml-cts/wiki/In-Case-of-Difficulty)
