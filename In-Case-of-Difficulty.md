@@ -42,6 +42,16 @@ Shows the user, host, and password attempted. Make sure resources/application.pr
 
 One problem (on Windows development systems only) relates to Windows making localhost (the IETF standard) hard to use. One workaround is to got into MySQL Workbench > Administration > User Permissions and change the permissions for user eml to allow connection from any node on your local network. Since most gateway/rounters use Name-Address Translation (NAT) with address of the form 192.168.1.* you can use the MySQL wild card to allow access for user 'eml' from **192.168.1.%**. This also works for typical Docker IP address assignments which are in the same subnet.
 
+* **You see a message including **java.lang.NoSuchMethodError: java.nio.ByteBuffer.clear()**
+See [Docker Configure and Run](https://github.com/EnergyMashupLab/eml-cts/wiki/Docker-Configure-and-Run) for details on the
+problem and its solution.
+
+*Solution*
+Summarized, you're running on a Java 8 Runtime Environment (JVM) but built on a later version. Use appropriate Maven dependencies and/or compiler flags to ensure that you build for Java 8.
+
+
+
+
 
 
 
