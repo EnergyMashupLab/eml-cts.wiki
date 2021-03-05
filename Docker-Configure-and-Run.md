@@ -1,4 +1,4 @@
-Here's a sample Docker file for parity-client:
+Remember that the EML-CTS project uses Java 8. Here's a sample Docker file for parity-client.
 
 ````
 FROM java:8
@@ -8,14 +8,17 @@ ADD client0620.conf client0620.conf
 EXPOSE 39401
 EXPOSE 39402
 CMD java -jar parity-client.jar 10.0.2.15 client0620.conf
-
 ````
 
-Oracle changed the class inheritance and placment of methods for buffer management after Java 8. This leads to an error similar to
-java.lang.NoSuchMethodError in java.nio.ByteBuffer.clear() as the method is Buffer.clear post Java 8.
+Oracle changed the class inheritance and location of methods for buffer management after Java 8. This leads to an error similar to
+java.lang.NoSuchMethodError in java.nio.ByteBuffer.clear() as the method is in Buffer.clear() in versions after Java 8.
 
-The solution is to use the compile-time flags to build for Java 8. Then running on the "java:8" JVM
+The solution is to use compile-time flags to build for Java 8. Then running on the "java:8" JVM
 used by this docker file works just fine. 
 See [Setting the -source and -target of the Java Compiler](https://maven.apache.org/plugins/maven-compiler-plugin/examples/set-compiler-source-and-target.html) for how accomplish this with Maven.
 
 A web search should help you set up Eclipse (the basis for Spring Tool Suite) to do this, typically with a download and install of JDK 8. 
+
+A future update to this page should include step-by-step instructions for source and target. Our source is *always* Java 8. 
+
+Finally, if you run the standalone non-docker version of eml-cts, and compile and run in the same Java level, it all works. The problem is visible when running on an earlier Java Runtime Environment.
