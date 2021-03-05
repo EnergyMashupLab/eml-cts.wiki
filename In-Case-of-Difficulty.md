@@ -12,10 +12,6 @@ In some branches, an explicit IP address for the LMM (or the docker containing i
 
 If you have just built parity-client.jar, make sure you're on the dev branch. The master branch of parity-cts DOES NOT CREATE A SOCKET for eml-cts to bind with. *Solution* git checkout dev in your local git repository.
 
-* **You see an error including java.net.BindException**
-*Solution*:
-Pending
-
 * **Problems builiding parity in Spring Tool Suite 4** usually with a message such as "prerequisites need to be built first", those prerequisites being the **net** and **util** libraries in parity-cts/libraries. This seems to go on indefinitely - you clean only net or util, build, and then try again with the same error.
 
 *Solution*:
@@ -54,6 +50,9 @@ problem and its solution.
 Summarized, you're running on a Java 8 Runtime Environment (JVM) but built on a later version. Use appropriate Maven dependencies and/or compiler flags to ensure that you build for Java 8.
 
 
+* **You see an error including java.net.BindException**
+*Solution*:
+Pending
 
 
 
