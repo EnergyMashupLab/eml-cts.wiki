@@ -60,7 +60,6 @@ Pending
 
 select agrona version which is compatible with sbe-tool. we have used agrona version 1.9.0 and sbe-tool version 1.20.4. Added dependencies in pom.xml file. 
 
-<!-- https://mvnrepository.com/artifact/org.agrona/agrona -->
 <dependency>
         <groupId>org.agrona</groupId>
  	<artifactId>agrona</artifactId>
