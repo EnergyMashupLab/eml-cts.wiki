@@ -24,3 +24,5 @@ In Spring Tool Suite 4 go to Preferences > Java > Compiler and select *JDK Compl
 A future update to this page should include step-by-step instructions for source and target. Our source is *always* Java 8.
 
 Finally, if you run the standalone non-docker version of eml-cts, and compile and run in the same Java level, it all works. The problem is visible when running on an earlier Java Runtime Environment.
+
+See [In Case of Difficulty](https://github.com/EnergyMashupLab/eml-cts/wiki/In-Case-of-Difficulty) for further description of the problem and solutions. **NoSuchMethodError** is the most common presentation of version asynchrony.
