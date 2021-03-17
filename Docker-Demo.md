@@ -1,3 +1,9 @@
+The following applies to the Fall 2020 Capstone Demo. The run configuration was two dockers containing 
+* Parity-System
+* Parity-Client
+
+EML-CTS was run in the "host" container; in the demo this was an Ubuntu Linux system running on localhost, to which Ubuntu assigned IP address 10.0.2.15 (which appears as the command line ip address for eml-cts in the parity-client docker file).
+
 This demo is for the experimental dev-docker branch. This will run the parity system .jar inside of a Docker Container to demonstrate the flexible deployment provided by Docker containers.
 
 ### What you need to replicate the demo
