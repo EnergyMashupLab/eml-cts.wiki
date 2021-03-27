@@ -87,15 +87,25 @@ For Mac - `docker build --tag eml:1.0 <PATH TO EML DOCKER FILE>`
 2. Create a docker network to run the container in with this command:
 `docker network create --subnet=192.168.1.1/24 ctsnet`
 
-3. Run the newly created Docker image inside a container using the specified IP with this command:
-> System:
+3. Run the newly created System Docker image inside a container using the specified IP with this command:
 `docker run --net ctsnet --ip 192.168.1.50 --name systemcontainer1 system:1.0`
 
-> Client:
+4. Run the newly created Client Docker image inside a container using the specified IP with this command:
 `docker run --net ctsnet --ip 192.168.1.51 --name clientcontainer1 client:1.0`
 
-> Mysql:
+5. Run the newly created MySQL Docker image inside a container using the specified IP with this command:
 `docker run --net ctsnet --ip 192.168.1.53 --name mysqlctsnet -p 3306:3306 -e MYSQL_ROOT_PASSWORD=capstone@123 mysql`
+
+6. Open MySQL console in docker using this command:
+`docker exec -it mysqlctsnet bash`
+
+7. Enter credentials in MySQL console using this command:
+`mysql -u root -pcapstone@123`
+
+8. To create and setup database and user use the following command in line:
+`create database nist_cts_eml;`
+`create user eml@192.168.1.52 identified by "";`
+`grant all on nist_cts_eml.* to eml@192.168.1.52;`
 
 > Eml:
 `docker run --net ctsnet --ip 192.168.1.52 --name emlcontainer1 eml:1.0`
