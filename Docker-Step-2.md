@@ -1,0 +1,101 @@
+# Docker Files
+> System Docker File
+````
+FROM java:8
+WORKDIR <PATH TO JAR & CONF FILE>
+ADD parity-system.jar parity-system.jar
+ADD system0620.conf system0620.conf
+EXPOSE 4000
+CMD java -jar parity-system.jar system0620.conf
+````
+> Client Docker File
+````
+FROM java:8
+WORKDIR <PATH TO JAR & CONF FILE>
+ADD parity-client.jar parity-client.jar
+ADD client0620.conf client0620.conf
+EXPOSE 39401
+EXPOSE 39402
+CMD java -jar parity-client.jar 192.168.1.52 client0620.conf
+````
+> Eml Docker File
+````
+FROM java:8
+WORKDIR <PATH TO JAR FILE>
+ADD eml-cts.jar eml-cts.jar
+EXPOSE 8080
+EXPOSE 39401
+EXPOSE 39402
+CMD java -jar eml-cts.jar
+````
+
+# Configuration Files
+> System Configuration File
+````
+market-data {
+  session             = parity
+  multicast-interface = 192.168.1.50
+  multicast-group     = 224.0.0.1
+  multicast-port      = 5000
+  request-address     = 192.168.1.50
+  request-port        = 5001
+}
+
+market-report {
+  session             = parity
+  multicast-interface = 192.168.1.50
+  multicast-group     = 224.0.0.1
+  multicast-port      = 6000
+  request-address     = 192.168.1.50
+  request-port        = 6001
+}
+
+order-entry {
+  address = 192.168.1.50
+  port    = 4000
+}
+...
+````
+> Client Configuration File
+````
+order-entry {
+  address  = 192.168.1.50
+  port     = 4000
+  username = parity
+  password = parity
+}
+...
+````
+
+# Setup
+1. Create docker images
+> System: For Windows - 
+`docker build -t system:1.0 <PATH TO SYSTEM DOCKER FILE>` 
+For Mac - `docker build --tag system:1.0 <PATH TO SYSTEM DOCKER FILE>`
+
+> Client: For Windows - 
+`docker build -t client:1.0 <PATH TO CLIENT DOCKER FILE>` 
+For Mac - `docker build --tag client:1.0 <PATH TO CLIENT DOCKER FILE>`
+
+> Eml: For Windows - 
+`docker build -t eml:1.0 <PATH TO EML DOCKER FILE>` 
+For Mac - `docker build --tag eml:1.0 <PATH TO EML DOCKER FILE>`
+
+> Mysql:
+`docker pull mysql` 
+
+2. Create a docker network to run the container in with this command:
+`docker network create --subnet=192.168.1.1/24 ctsnet`
+
+3. Run the newly created Docker image inside a container using the specified IP with this command:
+> System:
+`docker run --net ctsnet --ip 192.168.1.50 --name systemcontainer1 system:1.0`
+
+> Client:
+`docker run --net ctsnet --ip 192.168.1.51 --name clientcontainer1 client:1.0`
+
+> Mysql:
+`docker run --net ctsnet --ip 192.168.1.53 --name mysqlctsnet -p 3306:3306 -e MYSQL_ROOT_PASSWORD=capstone@123 mysql`
+
+> Eml:
+`docker run --net ctsnet --ip 192.168.1.52 --name emlcontainer1 eml:1.0`
