@@ -102,10 +102,14 @@ For Mac - `docker build --tag eml:1.0 <PATH TO EML DOCKER FILE>`
 7. Enter credentials in MySQL console using this command:
 `mysql -u root -pcapstone@123`
 
-8. To create and setup database and user use the following command in line:
-`create database nist_cts_eml;`
-`create user eml@192.168.1.52 identified by "";`
-`grant all on nist_cts_eml.* to eml@192.168.1.52;`
+8. Create/setup database and user using following command:
+> To create database: `create database nist_cts_eml;`
 
-> Eml:
+> To create user: `create user eml@192.168.1.52 identified by "";`
+
+> To grant full access of database to user: `grant all on nist_cts_eml.* to eml@192.168.1.52;`
+
+> To set password for user: `SET PASSWORD FOR 'eml'@'192.168.1.52' = 'capstone@123';`
+
+9. Run the newly created Eml Docker image inside a container using the specified IP with this command:
 `docker run --net ctsnet --ip 192.168.1.52 --name emlcontainer1 eml:1.0`
