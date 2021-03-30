@@ -91,7 +91,7 @@ For Mac - `docker build --tag eml:1.0 <PATH TO EML DOCKER FILE>`
 `docker run --net ctsnet --ip 192.168.1.50 --name systemcontainer1 system:1.0`
 
 4. Run the newly created Client Docker image inside a container using the specified IP with this command:
-`docker run --net ctsnet --ip 192.168.1.51 --name clientcontainer1 client:1.0`
+`docker run --net ctsnet --ip 192.168.1.51 -i -t --name clientcontainer1 client:1.0`
 
 5. Run the newly created MySQL Docker image inside a container using the specified IP with this command:
 `docker run --net ctsnet --ip 192.168.1.53 --name mysqlctsnet -p 3306:3306 -e MYSQL_ROOT_PASSWORD=capstone@123 mysql`
