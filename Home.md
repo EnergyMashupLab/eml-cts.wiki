@@ -10,7 +10,7 @@ Understanding the Code
   * [Web Services](https://github.com/EnergyMashupLab/eml-cts/wiki/Controller-and-Model-Class-for-Restful-Web-Services)
 
 Building and Running the Project 
-  * [Setup Run and Drive - with YouTube videos](  * [Setup Run and Drive - with YouTube videos](https://github.com/EnergyMashupLab/eml-cts/wiki/EML-CTS-Setup,-Run,-and-Drive))
+  * [Setup Run and Drive - with YouTube videos](https://github.com/EnergyMashupLab/eml-cts/wiki/EML-CTS-Setup,-Run,-and-Drive)
   * [Dependencies and Prerequisites](https://github.com/EnergyMashupLab/eml-cts/wiki/Dependencies-and-Prerequisites)
   * [Running the Project](https://github.com/EnergyMashupLab/eml-cts/wiki/Running-EML-CTS)
   * [Parity Terminal Client](https://github.com/EnergyMashupLab/eml-cts/wiki/Parity-Terminal-Client)
