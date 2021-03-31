@@ -56,7 +56,12 @@ Summarized, you're running on a Java 8 Runtime Environment (JVM) but built on a 
 
 * **You see an error including java.net.BindException**
 *Solution*:
-Pending
+As with other socket binding issues, verify that the socket IP and Port are correct. Certain versions of parity-client (for docker, but will be part of the main version at some point) take a second parameter, the IP address for eml-cts. For example, with the test Collections
+```
+java -jar parity-client.jar 127.0.0.1 etc/client0620.conf
+```
+communicates the IP address for LmeSocketServer for the parity CtsSocketClient to bind
+
 
 * **Can't find org.agrona**  Due to agrona dependency not found in pom.xml file.
 
@@ -79,7 +84,19 @@ Below is the link to add sbe-tool mvn dependency
 
 https://github.com/real-logic/simple-binary-encoding/wiki/Sbe-Tool-Maven
 
+* **Tenders are not appearing in parity-client when you type "orders"**
+*Solution*:
+Ensure that your setup and configuration files are correct and consistent between the parity client and system.
 
+It is **always** an error to use the example.conf files from Parity, as these do not define the instruments that eml-cts uses.
+
+Typical test runs would use client0620.conf and system0620.conf respectively for parity-client and parity-system. The location of those conf files are on the respective
+ command lines. If you are using our standard run configuration with June 20 hourly instruments the respective commands are
+```
+java -jar parity-client.jar 127.0.0.1 etc/client0620.conf
+java -jar parity-system.jar etc/system0620.conf
+```
+The instrument generator script that creates the respective conf files is (presently) in the dev branch at parity-cts/applications/cts-create-instruments/
 
 
 
