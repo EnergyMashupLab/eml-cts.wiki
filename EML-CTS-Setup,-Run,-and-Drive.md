@@ -17,6 +17,10 @@ EML-CTS is comprised of three interacting applications:
 ## Setup for Execution
 We strongly recommend you follow the setup instructions in [Running EML CTS - Part 1 - Setup](https://www.youtube.com/watch?v=w2fFl6bwDrs). Following those directions helps you avoid common errors, and saves you debugging time and effort.
 
+We create three desktop folders, one each for parity-client, parity-system, and eml-cts. This makes it easy to keep configuration files with the respective Parity applications, with the addition of copying the shaded/composed/uber jar files to the run folders.
+
+We then create a command shell and cd to the respective directories.
+
 As for all areas in build, setup, run, and drive we suggest [In Case of Difficulty](https://github.com/EnergyMashupLab/eml-cts/wiki/In-Case-of-Difficulty) which addresses common errors including those with error messages which do not clearly identify the source of the problem.
 
 ## Run and Drive
