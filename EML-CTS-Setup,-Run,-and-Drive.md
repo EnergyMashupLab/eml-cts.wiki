@@ -1,4 +1,4 @@
-# EML-CTS Setup
+# EML-CTS Setup, Run, and Drive
 
 The Energy Mashup Lab has published a number of development videos on [The Lab's YouTube Channel](https://www.youtube.com/channel/UCQHo-gktI0BMnrB3zSJBYQQ). We recommend subscribing to the channel for updates. The *Develop and Use* playlist will help you set up run and drive the applications.
 
