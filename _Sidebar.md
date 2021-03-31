@@ -10,7 +10,7 @@ Code Documentation
   * [Simple Binary Encoding (SBE)](https://github.com/EnergyMashupLab/eml-cts/wiki/Simple-Binary-Encoding-(SBE))
 
 Building and Running the Project 
-  * [Setup Run and Drive - with YouTube videos](https://github.com/EnergyMashupLab/eml-cts/wiki/Dependencies-and-Prerequisites)
+  * [Setup Run and Drive - with YouTube videos](https://github.com/EnergyMashupLab/eml-cts/wiki/EML-CTS-Setup,-Run,-and-Drive)
   * [Dependencies and Prerequisites](https://github.com/EnergyMashupLab/eml-cts/wiki/Dependencies-and-Prerequisites)
   * [Running the Project](https://github.com/EnergyMashupLab/eml-cts/wiki/Running-EML-CTS)
   * [Parity Terminal Client](https://github.com/EnergyMashupLab/eml-cts/wiki/Parity-Terminal-Client)
