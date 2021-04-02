@@ -112,4 +112,4 @@ For Mac - `docker build --tag eml:1.0 <PATH TO EML DOCKER FILE>`
 > To set password for user: `SET PASSWORD FOR 'eml'@'192.168.1.52' = 'capstone@123';`
 
 9. Run the newly created Eml Docker image inside a container using the specified IP with this command:
-`docker run --net ctsnet --ip 192.168.1.52 --name emlcontainer1 eml:1.0`
+`docker run --net ctsnet --ip 192.168.1.52 -p 8080:8080 --name emlcontainer1 eml:1.0`
