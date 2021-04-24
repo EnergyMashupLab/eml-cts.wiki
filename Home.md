@@ -14,11 +14,13 @@ Building and Running the Project
   * [Dependencies and Prerequisites](https://github.com/EnergyMashupLab/eml-cts/wiki/Dependencies-and-Prerequisites)
   * [Running the Project](https://github.com/EnergyMashupLab/eml-cts/wiki/Running-EML-CTS)
   * [Parity Terminal Client](https://github.com/EnergyMashupLab/eml-cts/wiki/Parity-Terminal-Client)
+  * [Project Build Steps](https://github.com/EnergyMashupLab/eml-cts/wiki/Project-Build-Steps)
+  * [In Case of Difficulty](https://github.com/EnergyMashupLab/eml-cts/wiki/In-Case-of-Difficulty)
+
+Docker
   * [Docker Configure and Run](https://github.com/EnergyMashupLab/eml-cts/wiki/Docker-Configure-and-Run)
   * [Docker Demo](https://github.com/EnergyMashupLab/eml-cts/wiki/Docker-Demo)
   * [Compile & Create Jar Files For The Docker](https://github.com/EnergyMashupLab/eml-cts/wiki/Compile-&-Create-Jar-Files-For-The-Docker)
   * [Create Docker Containers](https://github.com/EnergyMashupLab/eml-cts/wiki/Create-Docker-Containers)
   * [Docker Step-2](https://github.com/EnergyMashupLab/eml-cts/wiki/Docker-Step-2)
   * [Docker Quick Guide](https://github.com/EnergyMashupLab/eml-cts/wiki/Docker-Quick-Guide)
-  * [Project Build Steps](https://github.com/EnergyMashupLab/eml-cts/wiki/Project-Build-Steps)
-  * [In Case of Difficulty](https://github.com/EnergyMashupLab/eml-cts/wiki/In-Case-of-Difficulty)
