@@ -16,7 +16,7 @@ Building and Running the Project
   * [Parity Terminal Client](https://github.com/EnergyMashupLab/eml-cts/wiki/Parity-Terminal-Client)
   * [Docker Configure and Run](https://github.com/EnergyMashupLab/eml-cts/wiki/Docker-Configure-and-Run)
   * [Docker Demo](https://github.com/EnergyMashupLab/eml-cts/wiki/Docker-Demo)
-  * [Compile and create the jar files for docker](Compile-project-and-create-jar-files-for-docker)
+  * [Compile & Create Jar Files For The Docker](https://github.com/EnergyMashupLab/eml-cts/wiki/Compile-&-Create-Jar-Files-For-The-Docker)
   * [Create Docker Containers](Run-project-using-docker)
   * [Docker Step-2](https://github.com/EnergyMashupLab/eml-cts/wiki/Docker-Step-2)
   * [Docker Quick Guide](https://github.com/EnergyMashupLab/eml-cts/wiki/Docker-Quick-Guide)
