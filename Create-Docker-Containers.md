@@ -194,9 +194,9 @@ For Mac -
 `docker build --tag client:1.0 <PATH TO CLIENT DOCKER FILE>`
 
 > LMA: 
-For Windows - 
+* For Windows - 
 `docker build -t lma:1.0 <PATH TO EML DOCKER FILE>` 
-For Mac - 
+* For Mac - 
 `docker build --tag lma:1.0 <PATH TO EML DOCKER FILE>`
 
 > TEUA: 
