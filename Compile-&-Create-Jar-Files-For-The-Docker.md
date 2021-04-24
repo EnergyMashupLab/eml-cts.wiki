@@ -26,5 +26,5 @@
 3. Run one command at a time and copy generated jar files to any directory outside `target` directory.
    ![jar directory](pictures/docker-jar/jar-folder.PNG)
 
-    **Note**: Running Step-2 again will remove previously generated Jar file from target directory.
+    **Note**: Running Step 2 again will remove previously generated Jar file from target directory.
 
