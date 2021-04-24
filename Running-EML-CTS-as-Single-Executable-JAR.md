@@ -69,17 +69,19 @@ order-entry {
 
 # Setup
 1. Create docker images
-> System: For Windows - 
-`docker build -t system:1.0 <PATH TO SYSTEM DOCKER FILE>` 
-For Mac - `docker build --tag system:1.0 <PATH TO SYSTEM DOCKER FILE>`
+> parity-system: 
+* For Windows - `docker build -t system:1.0 <PATH TO SYSTEM DOCKER FILE>` 
+* For Mac - `docker build --tag system:1.0 <PATH TO SYSTEM DOCKER FILE>`
 
-> Client: For Windows - 
+> parity-client: 
+* For Windows - 
 `docker build -t client:1.0 <PATH TO CLIENT DOCKER FILE>` 
-For Mac - `docker build --tag client:1.0 <PATH TO CLIENT DOCKER FILE>`
+* For Mac - `docker build --tag client:1.0 <PATH TO CLIENT DOCKER FILE>`
 
-> Eml: For Windows - 
+> eml-cts: 
+* For Windows - 
 `docker build -t eml:1.0 <PATH TO EML DOCKER FILE>` 
-For Mac - `docker build --tag eml:1.0 <PATH TO EML DOCKER FILE>`
+* For Mac - `docker build --tag eml:1.0 <PATH TO EML DOCKER FILE>`
 
 2. Create a docker network to run the container in with this command:
 `docker network create --subnet=192.168.1.1/24 ctsnet`
