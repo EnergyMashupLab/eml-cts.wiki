@@ -1,11 +1,11 @@
-# Run all projects using docker
+# Run each executable JAR file built in [Part 1](https://github.com/EnergyMashupLab/eml-cts/wiki/Compile-&-Create-Jar-Files-For-The-Docker)
 
-## List of projects:
-* System
-* Client
+## List of executable JAR files:
+* Parity System
+* Parity Client
 * MySQL
-* LMA
-* TEUA
+* LMA (Local Market Agent and Local Market Manager)
+* TEUA (Transactive Energy User Agent)
 
 ## Summary
 1. Create Dockerfile for each application
@@ -19,7 +19,7 @@
 In one directory, keep all these files: parity system jar, config file for system & DockerFile for system
 
 <details>
-<summary>System Config File</summary>
+<summary>Parity System Config File</summary>
 
 ````
 market-data {
@@ -49,7 +49,7 @@ order-entry {
 </details>
 
 <details>
-<summary>System Docker File</summary>
+<summary>Parity System Docker File</summary>
 
 ````dockerfile
 FROM java:8
@@ -64,11 +64,11 @@ CMD java -jar parity-system.jar system0620.conf
 
 
 
-### Client:
+### Parity Client:
 In one directory, keep all these files: parity client jar, config file for client & DockerFile for client
 
 <details>
-<summary>Client Config File</summary>
+<summary>Parity Client Config File</summary>
 
 ````
 order-entry {
@@ -82,7 +82,7 @@ order-entry {
 </details>
 
 <details>
-<summary>Client Docker File</summary>
+<summary>Parity Client Docker File</summary>
 
 ````dockerfile
 FROM java:8
@@ -96,7 +96,7 @@ CMD java -jar parity-client.jar 192.168.1.54 client0620.conf
 </details>
 
 ### MySQL
-In one directory, keep all these files: sql file to create db structure & DockerFile for mysql
+In one directory, keep all these files: sql file to create db structure & DockerFile for MySQL
 
 <details>
 <summary>SQL file</summary>
