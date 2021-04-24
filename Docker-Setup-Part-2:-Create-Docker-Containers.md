@@ -16,7 +16,7 @@
 ## Required config and docker file for each application:
 
 ### System:
-In one directory, store these files: Parity System JAR, config file for Parity System, and Dockerfile for System. 
+In one directory, store these files: Parity System JAR, config file for Parity System, and the Dockerfile for System. 
 * Example: [This](https://github.com/EnergyMashupLab/eml-cts/tree/docker-split/Demo/system-run) directory, which uses the sample configuration file "system0620.conf". 
 
 <details>
@@ -66,7 +66,7 @@ CMD java -jar parity-system.jar system0620.conf
 
 
 ### Parity Client:
-In one directory, store these files: Parity Client JAR, config file for Parity Client, and the Dockerfile for client. 
+In one directory, store these files: Parity Client JAR, config file for Parity Client, and the Dockerfile for Client. 
 * Example: [This](https://github.com/EnergyMashupLab/eml-cts/tree/docker-split/Demo/client-run) directory, which uses the sample configuration file "client0620.conf". 
 
 <details>
