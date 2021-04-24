@@ -223,7 +223,7 @@ For Mac - `docker build --tag teua:1.0 <PATH TO EML DOCKER FILE>`
         * Run MYSQL from docker image: `docker run --net ctsnet --ip 192.168.1.53 --rm --name eml-mysql -p 3306:3306 mysql:1.0`
 
 6. Run the newly created LMA Docker image inside a container using the specified IP with this command:
-`TBD`
+`docker run --net ctsnet --ip 192.168.1.54 --name lmmacontainer1 lmma:1.0`
 
 7. Run the newly created TEUA Docker image inside a container using the specified IP with this command:
-`TBD`
+`docker run --net ctsnet --ip 192.168.1.55 -p 8080:8080 --name teuacontainer1 teua:1.0`
