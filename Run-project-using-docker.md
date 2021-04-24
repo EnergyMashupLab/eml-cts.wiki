@@ -155,7 +155,11 @@ In one directory, keep all these files: LMA jar & DockerFile for LMA
 ````dockerfile
 FROM java:8
 WORKDIR <PATH TO JAR FILE>
-# TBD
+ADD lmma.jar lmma.jar
+EXPOSE 8080
+EXPOSE 39401
+EXPOSE 39402
+CMD java -jar lmma.jar
 ````
 </details>
 
@@ -168,7 +172,9 @@ In one directory, keep all these files: TEUA jar & DockerFile for TEUA
 ````dockerfile
 FROM java:8
 WORKDIR <PATH TO JAR FILE>
-# TBD
+ADD teua.jar teua.jar
+EXPOSE 8080
+CMD java -jar teua.jar
 ````
 </details>
 
