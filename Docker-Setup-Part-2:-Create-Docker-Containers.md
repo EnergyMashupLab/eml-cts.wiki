@@ -219,7 +219,6 @@ CMD java -jar teua.jar
 5. Run MySQL:
     1. Approach 1: using mysql image and set up
         * Pull mysql docker image: `docker pull mysql`
-        * Run the newly created MySQL Docker image inside a container using the specified IP with this command: `docker run --net ctsnet --ip 192.168.1.53 --name mysqlctsnet -p 3306:3306 -e MYSQL_ROOT_PASSWORD=capstone@123 mysql`
         * Open MySQL console in docker using this command: `docker exec -it mysqlctsnet bash`
         * Enter credentials in MySQL console using this command: `mysql -u root -pcapstone@123`
         * Create/setup database and user using following command:
@@ -227,6 +226,7 @@ CMD java -jar teua.jar
             * To create user: `create user eml@192.168.1.52 identified by "";`
             * To grant full access of database to user: `grant all on nist_cts_eml.* to eml@192.168.1.52;`
             * To set password for user: `SET PASSWORD FOR 'eml'@'192.168.1.52' = 'capstone@123';`
+        * Run the newly created MySQL Docker image inside a container using the specified IP with this command: `docker run --net ctsnet --ip 192.168.1.53 --name mysqlctsnet -p 3306:3306 -e MYSQL_ROOT_PASSWORD=capstone@123 mysql`
 
     2. Approach 2: using docker file of MySQL:
         * Build Docker image: `docker build --tag mysql:1.0 <PATH TO MYSQL DOCKER FILE>`
