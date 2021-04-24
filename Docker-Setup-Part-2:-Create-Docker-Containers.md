@@ -1,4 +1,4 @@
-# Run each executable JAR file built in [Part 1](https://github.com/EnergyMashupLab/eml-cts/wiki/Compile-&-Create-Jar-Files-For-The-Docker)
+# Run each executable JAR file built in [Part 1](https://github.com/EnergyMashupLab/eml-cts/wiki/Docker-Setup-Part-1:-Compile-&-Create-Jar-Files-For-The-Docker)
 
 ## List of executable JAR files:
 * Parity System
