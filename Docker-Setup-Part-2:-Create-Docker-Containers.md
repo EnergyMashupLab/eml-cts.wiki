@@ -7,7 +7,7 @@
 * LMA (Local Market Agent and Local Market Manager)
 * TEUA (Transactive Energy User Agent)
 
-## Summary
+## Overview
 1. Create Dockerfile for each application
 2. Create required config files
 3. Build docker images
