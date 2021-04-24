@@ -181,21 +181,29 @@ CMD java -jar teua.jar
 
 ##  Setup
 1. Create docker images
-> System: For Windows - 
+> Parity System: 
+For Windows - 
 `docker build -t system:1.0 <PATH TO SYSTEM DOCKER FILE>` 
-For Mac - `docker build --tag system:1.0 <PATH TO SYSTEM DOCKER FILE>`
+For Mac - 
+`docker build --tag system:1.0 <PATH TO SYSTEM DOCKER FILE>`
 
-> Client: For Windows - 
+> Parity Client: 
+For Windows - 
 `docker build -t client:1.0 <PATH TO CLIENT DOCKER FILE>` 
-For Mac - `docker build --tag client:1.0 <PATH TO CLIENT DOCKER FILE>`
+For Mac - 
+`docker build --tag client:1.0 <PATH TO CLIENT DOCKER FILE>`
 
-> LMA: For Windows - 
+> LMA: 
+For Windows - 
 `docker build -t lma:1.0 <PATH TO EML DOCKER FILE>` 
-For Mac - `docker build --tag lma:1.0 <PATH TO EML DOCKER FILE>`
+For Mac - 
+`docker build --tag lma:1.0 <PATH TO EML DOCKER FILE>`
 
-> TEUA: For Windows - 
+> TEUA: 
+For Windows - 
 `docker build -t teua:1.0 <PATH TO EML DOCKER FILE>` 
-For Mac - `docker build --tag teua:1.0 <PATH TO EML DOCKER FILE>`
+For Mac - 
+`docker build --tag teua:1.0 <PATH TO EML DOCKER FILE>`
 
 2. Create a docker network to run the container in with this command:
 `docker network create --subnet=192.168.1.1/24 ctsnet`
