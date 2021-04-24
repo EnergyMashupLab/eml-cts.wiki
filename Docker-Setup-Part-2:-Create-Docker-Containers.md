@@ -224,9 +224,9 @@ CMD java -jar teua.jar
         * Enter credentials in MySQL console using this command: `mysql -u root -pcapstone@123`
         * Create/setup database and user using following command:
             * To create database: `create database nist_cts_eml;`
-            * To create user: `create user eml@192.168.1.52 identified by "";`
-            * To grant full access of database to user: `grant all on nist_cts_eml.* to eml@192.168.1.52;`
-            * To set password for user: `SET PASSWORD FOR 'eml'@'192.168.1.52' = 'capstone@123';`
+            * To create user: `create user eml@192.168.1.54 identified by "";`
+            * To grant full access of database to user: `grant all on nist_cts_eml.* to eml@192.168.1.54;`
+            * To set password for user: `SET PASSWORD FOR 'eml'@'192.168.1.54' = 'capstone@123';`
 
     2. Approach 2: using docker file of MySQL:
         * Build Docker image: `docker build --tag mysql:1.0 <PATH TO MYSQL DOCKER FILE>`
