@@ -19,7 +19,7 @@ Building and Running the Project
 
 Docker
   * [Docker Background](https://github.com/EnergyMashupLab/eml-cts/wiki/Docker-Background:-Docker-Configure-and-Run)
-  * [Docker Demo](https://github.com/EnergyMashupLab/eml-cts/wiki/Docker-Demo)
+  * [Docker Demo (as of Fall 2020)](https://github.com/EnergyMashupLab/eml-cts/wiki/Docker-Demo)
   * [Docker Setup Part 1](https://github.com/EnergyMashupLab/eml-cts/wiki/Docker-Setup-Part-1:-Compile-&-Create-Jar-Files-For-The-Docker)
   * [Docker Setup Part 2](https://github.com/EnergyMashupLab/eml-cts/wiki/Docker-Setup-Part-2:-Create-Docker-Containers)
   * [Running EML-CTS as a Single Executable JAR](https://github.com/EnergyMashupLab/eml-cts/wiki/Running-EML-CTS-as-Single-Executable-JAR)
