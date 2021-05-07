@@ -16,11 +16,9 @@ Dependencies for SBE
 -   Add the configuration in the pom.xml file as mentioned below, we use sbe
     1.20.4 version in our project.
 
-![](pictures/SBE_dependency_Config.png)
-
-![](complete/docs/pictures/SBE_dependency_Config.png)
-
 ![](https://github.com/EnergyMashupLab/eml-cts/blob/ccec08bb68194f47e50ab2ddf4aaa13fcd62480f/complete/docs/pictures/SBE_dependency_Config.png)
+
+
 
 How SBE works ?
 ===============
@@ -29,7 +27,7 @@ How SBE works ?
     file.
 
 -   SBE message schema contains the structure of the SBE message and defines all
-    the possible attributes. Marketpayloads-sbe.xml
+    the possible attributes Marketpayloads-sbe.xml.
 
 -   We define the encode method, in which we use an unsafe buffer to encode the
     message and message header encoder to encode all the attributes of the
@@ -59,7 +57,7 @@ How sbe is defined:<br>
 -   This communication between teua and lma is performed using resttemplate. And
     the following flow Chart illustrates how sbe works.
 
-![](media/181a14eb28c6b49126e1f9aa63bd3f67.png)
+![](https://github.com/EnergyMashupLab/eml-cts/blob/ccec08bb68194f47e50ab2ddf4aaa13fcd62480f/complete/docs/pictures/SBE_flowchart_Eiplayloads.png)
 
 -   When marketcreatetenderpayload.java is created encode method in
     SBEEncoderDecoder.java encodes the message using unsafebuffer and
@@ -74,8 +72,7 @@ How sbe is defined:<br>
 -   This communication between LmesocketClient - CTSSocketServer is performed
     using serversocket.
 
-![](media/293efe4ed0e989a90a8578b357d823b9.png)
-
+![](https://github.com/EnergyMashupLab/eml-cts/blob/ccec08bb68194f47e50ab2ddf4aaa13fcd62480f/complete/docs/pictures/SBE_flowchart_Marketplayloads.png)
 
 
 
@@ -91,8 +88,8 @@ We can achieve this by printing the message at every hop before encoding the mes
 
 * This will help us to track the message at every step, sample snapshot as follows.
 
-![Validation 1](complete/docs/pictures/SBE_Validatation_1.png)
+![](https://github.com/EnergyMashupLab/eml-cts/blob/ccec08bb68194f47e50ab2ddf4aaa13fcd62480f/complete/docs/pictures/SBE_Validatation_1.png)
 
 * Now if we cross verify we can validate the message at the encoder end. and the decoder end to validate the message.
 
-![Validation 2](complete/docs/pictures/SBE_Validatation_2.png)
+![](https://github.com/EnergyMashupLab/eml-cts/blob/ccec08bb68194f47e50ab2ddf4aaa13fcd62480f/complete/docs/pictures/SBE_Validation_2.png)
