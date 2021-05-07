@@ -197,15 +197,15 @@ CMD java -jar teua.jar
 
 > LMA: 
 * For Windows - 
-`docker build -t lma:1.0 <PATH TO EML DOCKER FILE>` 
+`docker build -t lma:1.0 <PATH TO LMA DOCKER FILE>` 
 * For Mac - 
-`docker build --tag lma:1.0 <PATH TO EML DOCKER FILE>`
+`docker build --tag lma:1.0 <PATH TO LMA DOCKER FILE>`
 
 > TEUA: 
 * For Windows - 
-`docker build -t teua:1.0 <PATH TO EML DOCKER FILE>` 
+`docker build -t teua:1.0 <PATH TO TEUA DOCKER FILE>` 
 * For Mac - 
-`docker build --tag teua:1.0 <PATH TO EML DOCKER FILE>`
+`docker build --tag teua:1.0 <PATH TO TEUA DOCKER FILE>`
 
 2. Create a docker network to run the container in with this command:
 `docker network create --subnet=192.168.1.1/24 ctsnet`
