@@ -16,7 +16,7 @@ Dependencies for SBE
 -   Add the configuration in the pom.xml file as mentioned below, we use sbe
     1.20.4 version in our project.
 
-![](media/52f8461407d2de0071cc2368f9bb6342.png)
+![dependency_Config](pictures/SBE_dependency_Config.png)
 
 How SBE works ?
 ===============
