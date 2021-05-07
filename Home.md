@@ -24,3 +24,6 @@ Docker
   * [Docker Setup Part 2](https://github.com/EnergyMashupLab/eml-cts/wiki/Docker-Setup-Part-2:-Create-Docker-Containers)
   * [Running EML-CTS as a Single Executable JAR](https://github.com/EnergyMashupLab/eml-cts/wiki/Running-EML-CTS-as-Single-Executable-JAR)
   * [Docker Quick Guide](https://github.com/EnergyMashupLab/eml-cts/wiki/Docker-Quick-Guide)
+
+
+* [Simple Binary Encoding](https://github.com/EnergyMashupLab/eml-cts/wiki/Simple-Binary-Encoding)
