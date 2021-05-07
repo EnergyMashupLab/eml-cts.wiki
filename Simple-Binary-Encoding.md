@@ -16,7 +16,9 @@ Dependencies for SBE
 -   Add the configuration in the pom.xml file as mentioned below, we use sbe
     1.20.4 version in our project.
 
-![dependency_Config](pictures/SBE_dependency_Config.png)
+![](pictures/SBE_dependency_Config.png)
+
+![](complete/docs/pictures/SBE_dependency_Config.png)
 
 ![](https://github.com/EnergyMashupLab/eml-cts/blob/ccec08bb68194f47e50ab2ddf4aaa13fcd62480f/complete/docs/pictures/SBE_dependency_Config.png)
 
