@@ -18,6 +18,8 @@ Dependencies for SBE
 
 ![dependency_Config](pictures/SBE_dependency_Config.png)
 
+![](https://github.com/EnergyMashupLab/eml-cts/blob/ccec08bb68194f47e50ab2ddf4aaa13fcd62480f/complete/docs/pictures/SBE_dependency_Config.png)
+
 How SBE works ?
 ===============
 
