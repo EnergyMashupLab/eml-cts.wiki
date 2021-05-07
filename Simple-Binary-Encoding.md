@@ -5,12 +5,13 @@ Dependencies for SBE
 
 -   Insert the agrona dependency in the pom.xml file to allow maven to run SBE.
 
-`               <dependency> <br>
-			<groupId>org.agrona</groupId> <br>
-			<artifactId>agrona</artifactId><br>
-			<version>1.9.0</version><br>
-		</dependency><br>
-`
+````               
+    <dependency>
+           <groupId>org.agrona</groupId>
+           <artifactId>agrona</artifactId>
+	   <version>1.9.0</version>
+    </dependency>
+````
 
 -   Add the configuration in the pom.xml file as mentioned below, we use sbe
     1.20.4 version in our project.
