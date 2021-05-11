@@ -1,8 +1,6 @@
-Overview:
+## Overview:
 
 SBE is designed by FIX Trading company, which is industry standard trading protocol designed for high frequency trading.
-
-Following gives a glimpse of how we implemented SBE in our project.
 
 ### Index: 
 * [SBE Dependencies](#dependencies)
@@ -13,6 +11,7 @@ Following gives a glimpse of how we implemented SBE in our project.
 
 <a id="dependencies"></a>Dependencies for SBE
 ====================
+ The SBE Tool does not have a dedicated Maven plugin. So we need to add few dependencies and configurations as follows:
 -   Insert the agrona dependency in the pom.xml file to allow maven to run SBE.
 
 ````               
@@ -28,7 +27,7 @@ Following gives a glimpse of how we implemented SBE in our project.
 
 ![](https://github.com/EnergyMashupLab/eml-cts/blob/ccec08bb68194f47e50ab2ddf4aaa13fcd62480f/complete/docs/pictures/SBE_dependency_Config.png)
 
--   [Click here](https://github.com/real-logic/simple-binary-encoding/wiki/Sbe-Tool-Maven) for detailed step by step.
+-   [Refer](https://github.com/real-logic/simple-binary-encoding/wiki/Sbe-Tool-Maven) how to add plugins in maven project.
 
 
 <a id="sbe-works"></a> How SBE works?
@@ -38,7 +37,7 @@ Following gives a glimpse of how we implemented SBE in our project.
     file.
 
 -   SBE message schema contains the structure of the SBE message and defines all
-    the possible attributes [Marketpayloads-sbe.xml] (https://github.com/EnergyMashupLab/eml-cts/blob/dev-sbe/complete/src/main/resources/MarketPayloads-sbe.xml)
+    the possible attributes [Marketpayloads-sbe.xml](https://github.com/EnergyMashupLab/eml-cts/blob/dev-sbe/complete/src/main/resources/MarketPayloads-sbe.xml)
 
 -   We define the encode method, in which we use an unsafe buffer to encode the
     message and [message header encoder](https://github.com/EnergyMashupLab/eml-cts/tree/dev-sbe/complete/src/main/java/org/theenergymashuplab/cts/sbe) to encode all the attributes of the
@@ -53,7 +52,7 @@ Following gives a glimpse of how we implemented SBE in our project.
 <a id="sbe-defined"> </a> How SBE is defined:<br>
 =======================
 
--   TEUA creates a tender by updating [EiCreateTenderPayload.java] (https://github.com/EnergyMashupLab/eml-cts/blob/dev-sbe/complete/src/main/java/org/theenergymashuplab/cts/controller/payloads/EiCreatedTenderPayload.java)
+-   TEUA creates a tender by updating [EiCreateTenderPayload.java](https://github.com/EnergyMashupLab/eml-cts/blob/dev-sbe/complete/src/main/java/org/theenergymashuplab/cts/controller/payloads/EiCreatedTenderPayload.java)
 
 -   Encode method in [TeuaRestController.java](https://github.com/EnergyMashupLab/eml-cts/blob/dev-sbe/complete/src/main/java/org/theenergymashuplab/cts/controller/TeuaRestController.java) tries to encode the message using
     byte buffers and sent it using resttemplate which is received at
@@ -62,7 +61,7 @@ Following gives a glimpse of how we implemented SBE in our project.
 -   This SBE message is decoded at lmaRestcontroller using SBE Decoder method.
 
 -   SBE message is encoded at LmaRestController.java and sent to
-    LmeRestController.java by using EiCreatedTenderPayload.java
+    [LmeRestController.java](https://github.com/EnergyMashupLab/eml-cts/blob/dev-sbe/complete/src/main/java/org/theenergymashuplab/cts/controller/LmeRestController.java) by using [EiCreateTenderPayload.java](https://github.com/EnergyMashupLab/eml-cts/blob/dev-sbe/complete/src/main/java/org/theenergymashuplab/cts/controller/payloads/EiCreatedTenderPayload.java)
 
 -   This communication between TEUA and LMA is performed using resttemplate And
     the following flow Chart illustrates how SBE works.
@@ -70,16 +69,16 @@ Following gives a glimpse of how we implemented SBE in our project.
 ![](https://github.com/EnergyMashupLab/eml-cts/blob/ccec08bb68194f47e50ab2ddf4aaa13fcd62480f/complete/docs/pictures/SBE_flowchart_Eiplayloads.png)
 
 -   When marketcreatetenderpayload.java is created encode method in
-    SBEEncoderDecoder.java encodes the message using unsafebuffer and
+    [SBEEncoderDecoder.java](https://github.com/EnergyMashupLab/eml-cts/blob/dev-sbe/complete/src/main/java/org/theenergymashuplab/cts/sbe/SBEEncoderDecoder_EML.java) encodes the message using unsafebuffer and
     MarketCreateTenderPayloadEncoder to encode the message.
 
 -   This message is received by the CTSSocketServer.java which decodes the
-    message using MarketcreatetenderpayloadDecoder
+    message using [MarketcreatetenderpayloadDecoder](https://github.com/EnergyMashupLab/parity-cts/blob/dev-sbe/applications/client/src/main/java/com/paritytrading/parity/sbe/SBEEncoderDecoder_Parity.java)
 
--   If there is a match then CTSSocketClient.java will create an matchnumber
+-   If there is a match then [CTSSocketClient.java](https://github.com/EnergyMashupLab/parity-cts/blob/dev-sbe/applications/client/src/main/java/com/paritytrading/parity/client/CtsSocketClient.java) will create an matchnumber
     along with parityorderId.
 
--   This communication between LmesocketClient - CTSSocketServer is performed
+-   This communication between [LmesocketClient](https://github.com/EnergyMashupLab/eml-cts/blob/dev-sbe/complete/src/main/java/org/theenergymashuplab/cts/LmeSocketClient.java) - [CTSSocketServer](https://github.com/EnergyMashupLab/parity-cts/blob/dev-sbe/applications/client/src/main/java/com/paritytrading/parity/client/CtsSocketServer.java) is performed
     using serversocket.
 
 ![](https://github.com/EnergyMashupLab/eml-cts/blob/ccec08bb68194f47e50ab2ddf4aaa13fcd62480f/complete/docs/pictures/SBE_flowchart_Marketplayloads.png)
@@ -105,4 +104,4 @@ We can achieve this by printing the message at every hop before encoding the mes
 <a id="references"> </a> Few useful references:
 ===================================
 * FIX trading protocol, [SBE detailed synopsis](https://www.fixtrading.org/standards/sbe-online/)
-* SBE dependencies are not pre-installed in Maven, so we need to add few dependencies and configurations in pom.xml file. [click here for step by step](https://github.com/real-logic/simple-binary-encoding/wiki/Sbe-Tool-Maven).
+* SBE dependencies are not pre-defined in Maven, so we need to add few dependencies and configurations in pom.xml file. [click here for step by step](https://github.com/real-logic/simple-binary-encoding/wiki/Sbe-Tool-Maven).
