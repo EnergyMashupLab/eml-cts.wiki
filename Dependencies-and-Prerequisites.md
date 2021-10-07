@@ -51,6 +51,8 @@ Test with `echo $PATH` and you should see multiple directory locations separated
 --------------------
 We recommend using the Spring Tool Suite 4 with Eclipse integration. Some developers have used IntelliJ full version instead. That version supports Spring Boot, and is no cost for students and work on open-source projects).
 
+*The Generation of a Spring Tool Template is for historical information only. There is no need to follow the generation steps if you are cloning EML-CTS*
+
 You can download the appropriate installer for your operating system from [spring.io/tools](https://spring.io/tools).
 
 Once installed, go to [start.spring.io](https://start.spring.io/) and generate a Spring Boot Setup with the following configuration:
