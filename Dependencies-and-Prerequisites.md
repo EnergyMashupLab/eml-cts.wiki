@@ -61,6 +61,8 @@ Once installed, go to [start.spring.io](https://start.spring.io/) and generate a
 
 Importing the generated folder into Spring Tools 4 will give you the proper configuration for this project.
 
+See [Running the Project](https://github.com/EnergyMashupLab/eml-cts/wiki/Running-EML-CTS) for project import.
+
 <a id="apache-maven"></a>Apache Maven
 ------------------------
 You should [install the latest version of Maven](http://maven.apache.org/install.html) (3.6.3 is current as of this writing). Be certain that your shell's PATH variables pick up the executable.
