@@ -1,3 +1,5 @@
+**This page under construction--we prefer git with smart import, not as a Maven Project, into Spring Tool Suite. Other updates pending.**
+
 ### Importing Maven Projects from Git into Eclipse
 #### Step 1: 
 
@@ -12,7 +14,7 @@ Use the command &#39;git clone&#39; to create a clone of the repository.
 
 ![](pictures/step2.PNG)
 
-Change the directory using &#39;cd&#39; command and go to NIST-CTS-Agents.
+Change the directory using &#39;cd&#39; command and go to eml-cts.
 
 #### Step 3:
 
