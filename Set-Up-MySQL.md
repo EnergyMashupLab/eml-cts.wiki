@@ -1,4 +1,6 @@
-This updates the MySQL setup to the project configuration as of September 2020. The database configuration must match that in application.properties or the Java Data Base Connection will fail.
+This updates the MySQL setup to the project configuration as of September 2020. 
+
+The database configuration, user login and password, must match that in .../src/main/resources/application.properties or the Java Data Base Connection will fail.
 
 The Schema Name (MySQL term for a *database*) is nist-cts-eml; the user name is eml, and the password is as shown. (In a deployment there are ways to avoid clear text for passwords).
 
