@@ -32,11 +32,8 @@ EML-CTS uses Spring Tool Suite 4 and Maven for development and build tools. The 
 This project uses git and Github for its version control needs. If you are not familiar with git, tutorials and a cheat sheet can be found at [https://www.atlassian.com/git/tutorials](https://www.atlassian.com/git/tutorials/atlassian-git-cheatsheet)
 
 ### Running your code
-To run your code in the IDE You should have a working MySQL database locally
-with a database named **njit_cts_eml**. See the [Running documentation](Running-EML-CTS) for more information.
-
-For more detail on creating the MySQL database. Login user (root\@localhost)
-and password are in src/main/resources/application.properties. 
+To run your code in the IDE you should have a working MySQL database locally
+with a database named **nist_cts_eml**. See the [Set Up MySQL](Running-EML-CTS) for more information.
 
 In Eclipse
 ```
