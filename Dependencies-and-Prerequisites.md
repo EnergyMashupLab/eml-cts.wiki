@@ -1,5 +1,6 @@
 ### Summary of Prerequisites: 
 * [Java 8 JDK](#java-jdk)
+* [Historical Information - Generating a Spring Boot Application](#historical-information)
 * [Spring Tool Suite 4](#spring-tools-4)
 * [Apache Maven](#apache-maven)
 * [MySQL Server 5.1 or later](#mysql)
@@ -47,11 +48,10 @@ Then test with `echo $JAVA_HOME` to ensure the correct path was inserted.
 
 Test with `echo $PATH` and you should see multiple directory locations separated by a ":", with one of them now being the Java bin directory.
 
-<a id="spring-tools-4"></a>Spring Tool Suite 4 (STS)
---------------------
-We recommend using the Spring Tool Suite 4 with Eclipse integration. Some developers have used IntelliJ full version instead. That version supports Spring Boot, and is no cost for students and work on open-source projects).
 
-**The Generation of a Spring Tool Template is for historical information only. There is no need to follow the generation steps if you are cloning EML-CTS**
+<a id="historical-information"></a>Historical Information - Generating a Spring Boot Project
+
+**The Generation of a Spring Tool Template is for HISTORICAL INFORMATION only. These steps were used to generate the first version of EML-CTS. There is no need to follow the generation steps if you are cloning EML-CTS**
 
 You can download the appropriate installer for your operating system from [spring.io/tools](https://spring.io/tools).
 
@@ -60,6 +60,10 @@ Once installed, go to [start.spring.io](https://start.spring.io/) and generate a
 ![Spring Boot Setup Configuration](pictures/SpringBootSetup20191210.png)
 
 Importing the generated folder into Spring Tools 4 will give you the proper configuration for this project.
+
+<a id="spring-tools-4"></a>Spring Tool Suite 4 (STS)
+--------------------
+We recommend using the Spring Tool Suite 4 with Eclipse integration. Some developers have used IntelliJ full version instead. That version supports Spring Boot, and is no cost for students and work on open-source projects).
 
 See [Running the Project](https://github.com/EnergyMashupLab/eml-cts/wiki/Running-EML-CTS) for project import.
 
@@ -72,6 +76,8 @@ We use the Maven command line for some build steps and packaging of shaded jars.
 <a id="mysql"></a>MySQL Server and MySQL Workbench
 ---------------------
 This project requires **MySQL 5.1 or later** but Community Edition 8 is a better choice for most developers.
+
+After setting up the MySQL code [Setting Up MySQL](https://github.com/EnergyMashupLab/eml-cts/wiki/Set-Up-MySQL-for-EML-CTS) describes how to set up the database.
 
 You can download the appropriate installer for your operating system from [mysql.com/downloads](https://dev.mysql.com/downloads/installer/). There are two installers on the download page. For this project it is recommended you download **mysql-installer-community-8.0.19.0** or later.
 
