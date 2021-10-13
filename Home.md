@@ -13,7 +13,7 @@ Understanding the Code
 Building and Running the Project 
   * [Setup Run and Drive - with YouTube videos](https://github.com/EnergyMashupLab/eml-cts/wiki/EML-CTS-Setup,-Run,-and-Drive)
   * [Dependencies and Prerequisites](https://github.com/EnergyMashupLab/eml-cts/wiki/Dependencies-and-Prerequisites)
-  * [Setting Up MySQL](https://github.com/EnergyMashupLab/eml-cts/wiki/Set-Up-MySQL-for-EML-CTS)
+  * [Setting Up MySQL](https://github.com/EnergyMashupLab/eml-cts/wiki/Set-Up-MySQL)
   * [Parity Terminal Client](https://github.com/EnergyMashupLab/eml-cts/wiki/Parity-Terminal-Client)
   * [Project Build Steps](https://github.com/EnergyMashupLab/eml-cts/wiki/Project-Build-Steps)
   * [In Case of Difficulty](https://github.com/EnergyMashupLab/eml-cts/wiki/In-Case-of-Difficulty)
