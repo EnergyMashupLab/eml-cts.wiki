@@ -35,7 +35,7 @@ This project uses git and Github for its version control needs. If you are not f
 To run your code in the IDE you should have a working MySQL database locally
 with a database named **nist_cts_eml**. See the [Set Up MySQL](Running-EML-CTS) for more information.
 
-In Eclipse
+In Spring Tool Suite or Eclipse
 ```
 (right click on project -> run as -> Spring boot app
 ```
