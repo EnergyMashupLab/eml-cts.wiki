@@ -231,6 +231,7 @@ CMD java -jar teua.jar
     2. Approach 2: using docker file of MySQL:
         * Build Docker image: `docker build --tag mysql:1.0 <PATH TO MYSQL DOCKER FILE>`
         * Run MYSQL from docker image: `docker run --net ctsnet --ip 192.168.1.53 --rm --name eml-mysql -p 3306:3306 mysql:1.0`
+        * _Note_: In case of error (Bind: Address already in use), run `sudo service mysql stop` then run MYSQL from docker image again.
 
 6. Run the newly created LMA Docker image inside a container using the specified IP with this command:
 `docker run --net ctsnet --ip 192.168.1.54 --name lmmacontainer1 lma:1.0`
