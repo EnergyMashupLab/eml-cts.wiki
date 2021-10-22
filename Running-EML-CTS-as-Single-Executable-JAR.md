@@ -108,6 +108,7 @@ order-entry {
         * Download Docker and sql file and keep both files in same directory: [Download](https://github.com/EnergyMashupLab/eml-cts/tree/829676c5facb74ee053d208797bc8b56debd88ff/Demo/mysql-run)
         * Build Docker image: `docker build --tag mysql:1.0 <PATH TO MYSQL DOCKER FILE>`
         * Run MYSQL from docker image: `docker run --net ctsnet --ip 192.168.1.53 --rm --name eml-mysql -p 3306:3306 mysql:1.0`
+        * _Note_: In case of error (Bind: Address already in use), run `sudo service mysql stop` then run MYSQL from docker image again.
 
 6. Run the newly created Eml Docker image inside a container using the specified IP with this command:
 `docker run --net ctsnet --ip 192.168.1.52 -p 8080:8080 --name emlcontainer1 eml:1.0`
