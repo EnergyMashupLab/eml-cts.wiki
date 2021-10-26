@@ -101,6 +101,7 @@ The instrument generator script that creates the respective conf files is (prese
 * **Docker interferes with Wifi not letting user to access the internet**
 
 *Solution*:
+
 A temporary fix was to use the following command to delete the ctsnet network that was created using 
 ```
 docker network rm ctsnet
