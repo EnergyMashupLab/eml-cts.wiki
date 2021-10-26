@@ -99,6 +99,7 @@ java -jar parity-system.jar etc/system0620.conf
 The instrument generator script that creates the respective conf files is (presently) in the dev branch at parity-cts/applications/cts-create-instruments/
 
 * **Docker interferes with Wifi not letting user to access the internet**
+
 *Solution*:
 A temporary fix was to use the following command to delete the ctsnet network that was created using 
 ```
