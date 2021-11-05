@@ -120,4 +120,12 @@ docker network rm ctsnet
 
 `sudo service mysql stop` then re-run
 
+* **Docker Fails to Build With Java 11**
+![Docker_Java11_Error](https://user-images.githubusercontent.com/54914479/140589278-22dbb71b-9f60-4169-b7c8-7217523e761e.JPG)
+
+*Solution*:
+
+Change FROM java:11 to From openjdk:11 in Dockerfile and re-run
+
+
 
