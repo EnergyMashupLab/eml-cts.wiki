@@ -107,7 +107,7 @@ A temporary fix was to use the following command to delete the ctsnet network th
 docker network rm ctsnet
 ```
 * **Docker Throws Permissions Error When Trying to Run Docker Commands**
-[](https://github.com/EnergyMashupLab/eml-cts/issues/50#issue-1046296294)
+![](https://github.com/EnergyMashupLab/eml-cts/issues/50#issue-1046296294)
 *Solution*:
 
 `sudo <docker_command>`
