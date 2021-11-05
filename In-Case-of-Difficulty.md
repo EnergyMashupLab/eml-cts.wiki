@@ -125,7 +125,7 @@ docker network rm ctsnet
 
 *Solution*:
 
-Change FROM java:11 to From openjdk:11 in Dockerfile and re-run
+Change FROM java:11 to FROM openjdk:11 in Dockerfile and re-run
 
 
 
