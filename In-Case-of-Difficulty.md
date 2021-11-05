@@ -113,4 +113,11 @@ docker network rm ctsnet
 
 `sudo <docker_command>`
 
+* **MySQL Fails to Start Using Docker**
+![sql-error](https://user-images.githubusercontent.com/54914479/140588263-3cea68ec-afe2-4391-8e41-cee8b086803d.JPG)
+
+*Solution*:
+
+`sudo service mysql stop` then re-run
+
 
