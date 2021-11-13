@@ -129,5 +129,15 @@ Eventually we will need to use ctsnet as it is used to communicate with the cont
 
 Change FROM java:11 to FROM openjdk:11 in Dockerfile and re-run
 
+* **No Route To Host Exception While Running Client with Docker**
+![Client_Exception](https://user-images.githubusercontent.com/54914479/141599216-5ff125fb-7bd2-4f6b-9947-c389105ae3bd.JPG)
+
+*Solution*:
+This is a timing issue. In order to solve it, ensure that the LMA container is started within 20 seconds after starting the Client container. The best order to run the docker containers is as follows:
+1) System Container
+2) SQL Container
+3) TEUA Container
+4) Client Container
+5) LMA Container
 
 
