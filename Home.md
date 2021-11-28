@@ -27,6 +27,6 @@ Docker
   * [Docker Quick Guide](https://github.com/EnergyMashupLab/eml-cts/wiki/Docker-Quick-Guide)
 
 RabbitMQ
-  * [RabbitMQ Tutorial](https://github.com/EnergyMashupLab/eml-cts/wiki/RabbitMQ-tutorial)
+  * [RabbitMQ Setup](https://github.com/EnergyMashupLab/eml-cts/wiki/RabbitMQ-Setup)
 
 
