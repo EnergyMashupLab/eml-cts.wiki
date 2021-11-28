@@ -19,6 +19,8 @@ git pull origin dev-rabbitmq   # should be up to date already
 mvn package # inside complete directory
 
 ```
+
+### Running
 * inside of Spring tools import the existing maven project
 * run Parity System and Parity Client
 * run eml-cts as a Spring Boot app
