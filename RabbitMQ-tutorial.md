@@ -28,4 +28,4 @@ mvn package # inside complete directory
 
 
 ### Useful link to understand and get RabbitMQ to run on your own
-*tutorial for RabbitMQ - [https://spring.io/guides/gs/messaging-rabbitmq/#scratch](https://spring.io/guides/gs/messaging-rabbitmq/#scratch) 
+* tutorial for RabbitMQ - [https://spring.io/guides/gs/messaging-rabbitmq/#scratch](https://spring.io/guides/gs/messaging-rabbitmq/#scratch) 
