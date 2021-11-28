@@ -26,4 +26,7 @@ Docker
   * [Running EML-CTS as a Single Executable JAR](https://github.com/EnergyMashupLab/eml-cts/wiki/Running-EML-CTS-as-Single-Executable-JAR)
   * [Docker Quick Guide](https://github.com/EnergyMashupLab/eml-cts/wiki/Docker-Quick-Guide)
 
+RabbitMQ
+  * [RabbitMQ Tutorial](https://github.com/EnergyMashupLab/eml-cts/wiki/RabbitMQ-tutorial)
+
 
