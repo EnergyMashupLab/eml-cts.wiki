@@ -1,5 +1,5 @@
 ### RabbitMQ setup requirements:
-*Installation of RabbitMQ - [rabbitMQ installation](https://www.rabbitmq.com/install-debian.html)
+* Installation of RabbitMQ - [rabbitMQ installation](https://www.rabbitmq.com/install-debian.html)
 
 
 ### What you need to replicate the demo
