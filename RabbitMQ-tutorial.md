@@ -25,5 +25,5 @@ mvn package # inside complete directory
 * Go to postman and send tenders through
 
 
-### Useful link to get RabbitMQ to run
+### Useful link to understand and get RabbitMQ to run on your own
 *tutorial for RabbitMQ - [https://spring.io/guides/gs/messaging-rabbitmq/#scratch](https://spring.io/guides/gs/messaging-rabbitmq/#scratch) 
