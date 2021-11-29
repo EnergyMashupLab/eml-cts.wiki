@@ -1,5 +1,6 @@
 ### RabbitMQ setup requirements:
 * Installation of RabbitMQ - [rabbitMQ installation](https://www.rabbitmq.com/install-debian.html)
+* Installation of RabbitMQ using Docker - [RabbitMQ/Docker](https://www.rabbitmq.com/download.html)
 
 
 ### What you need to replicate the demo
