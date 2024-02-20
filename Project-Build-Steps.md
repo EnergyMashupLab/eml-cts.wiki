@@ -33,7 +33,7 @@ This project uses git and Github for its version control needs. If you are not f
 
 ### Running your code
 To run your code in the IDE you should have a working MySQL database locally
-with a database named **nist_cts_eml**. See the [Set Up MySQL](Running-EML-CTS) for more information.
+with a database named **nist_cts_eml**. See the [Set Up MySQL](https://github.com/EnergyMashupLab/eml-cts/wiki/Set-Up-MySQL) for more information.
 
 In Spring Tool Suite or Eclipse
 ```
