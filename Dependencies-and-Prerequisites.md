@@ -77,7 +77,7 @@ We use the Maven command line for some build steps and packaging of shaded jars.
 ---------------------
 This project requires **MySQL 5.1 or later** but Community Edition 8 is a better choice for most developers.
 
-After setting up the MySQL code [Setting Up MySQL](https://github.com/EnergyMashupLab/eml-cts/wiki/Set-Up-MySQL-for-EML-CTS) describes how to set up the database.
+After setting up the MySQL code [Setting Up MySQL](https://github.com/EnergyMashupLab/eml-cts/wiki/Set-Up-MySQL) describes how to set up the database.
 
 You can download the appropriate installer for your operating system from [mysql.com/downloads](https://dev.mysql.com/downloads/installer/). There are two installers on the download page. For this project it is recommended you download **mysql-installer-community-8.0.19.0** or later.
 
