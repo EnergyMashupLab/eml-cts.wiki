@@ -32,4 +32,4 @@ General Tech Guides
 
 Spring 2024 Updates
  * [MySQL Case Sensitive Table Name Issue](https://github.com/EnergyMashupLab/eml-cts/wiki/MySQL-Case-Sensitive-Table-Name-Issue)
- * [Version Migration](https://github.com/EnergyMashupLab/eml-cts/wiki/Version-Migration)
+ * [Migrating EML-CTS from Java 8 to Java 21](https://github.com/EnergyMashupLab/eml-cts/wiki/Migrating-EML%E2%80%90CTS-from-Java-8-to-Java-21)
