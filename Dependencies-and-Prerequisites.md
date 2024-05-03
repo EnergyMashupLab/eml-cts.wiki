@@ -1,5 +1,5 @@
 ### Summary of Prerequisites: 
-* [Java 8 JDK](#java-jdk)
+* [Java 8 JDK \(Historical\)](#java-jdk)
 * [Historical Information - Generating a Spring Boot Application](#historical-information)
 * [Spring Tool Suite 4](#spring-tools-4)
 * [Apache Maven](#apache-maven)
@@ -7,15 +7,15 @@
 * [MySQL Workbench](#mysql)
 * [Apache Tomcat 9 \(optional\)](#apache-tomcat)
 
-<a id="java-jdk"></a>Java 8 JDK 
+<a id="java-jdk"></a>Java 21 JDK 
 --------------------
-Download the appropriate installer for your operating system from the [Java 8 download page.](https://www.oracle.com/java/technologies/javase/javase-jdk8-downloads.html)
+Download the appropriate installer for your operating system from the [Java 21 download page.](https://www.oracle.com/java/technologies/downloads/#java21)
 
-**NOTE: Java 8 is end-of-life and requires an Oracle account login to download. We plan to move to Java 11 in 2021.**
+**NOTE: We've moved to Java 21 in 2024. Previous versions of EML-CTS used Java 8**
 
 ### Windows Installation 
 
-The preferred Windows installer is **jdk-8u251-windows-x64_bin.exe**.
+The preferred Windows installer is **jdk-21_windows-x64_bin.exe**.
 
 #### Creating PATH Environment Variable 
 
@@ -25,12 +25,12 @@ The preferred Windows installer is **jdk-8u251-windows-x64_bin.exe**.
 
 3. Add the location of the bin folder to the **PATH** variable in **System Variables**. This location will typically look like this:
 ```
-C:\Program Files\Java\jdk1.8.0_251\bin
+C:\Program Files\Java\jdk-21\bin
 ```
 
 ### Linux installation (Debian/Ubuntu)
 
-The preferred Linux archive is **jdk-8u271-linux-x64.tar.gz**
+The preferred Linux archive is **jdk-21_linux-x64_bin.tar.gz**
 
 Unpack .tar.gz file in desired directory. The recommended location is `/usr/lib/jvm/`
 
