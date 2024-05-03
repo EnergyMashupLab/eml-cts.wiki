@@ -31,4 +31,5 @@ General Tech Guides
   * [Web Services](https://github.com/EnergyMashupLab/eml-cts/wiki/Controller-and-Model-Class-for-Restful-Web-Services)
 
 Spring 2024 Updates
- * [Resolving SQL issues on Linux](https://github.com/EnergyMashupLab/eml-cts/wiki/MySQL-Case-Sensitive-Table-Name-Issue)
+ * [MySQL Case Sensitive Table Name Issue](https://github.com/EnergyMashupLab/eml-cts/wiki/MySQL-Case-Sensitive-Table-Name-Issue)
+ * [Version Migration](https://github.com/EnergyMashupLab/eml-cts/wiki/Version Migration)
