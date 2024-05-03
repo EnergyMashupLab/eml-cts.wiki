@@ -1,5 +1,5 @@
 ### Summary of Prerequisites: 
-* [Java 8 JDK \(Historical\)](#java-jdk)
+* [Java 21 JDK](#java-jdk)
 * [Historical Information - Generating a Spring Boot Application](#historical-information)
 * [Spring Tool Suite 4](#spring-tools-4)
 * [Apache Maven](#apache-maven)
