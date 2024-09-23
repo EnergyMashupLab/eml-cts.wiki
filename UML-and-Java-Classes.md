@@ -1,3 +1,5 @@
+NOTE: The UML presented on this page is from the first CTS Draft Standard; this page will eventually be updated.
+
 Standards and Models Used
 ====================
 ### Standards Used
