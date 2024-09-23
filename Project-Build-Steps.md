@@ -10,7 +10,7 @@ Most work is in the **dev** branch (or branches copied from dev) of the reposito
 3.  Clone the current project into your local machine. Checkout may require the
     **-f** flag. (Substitute the repository you're working with as necessary).
 
-*Note* that Spring Tool Suite can import from Github; these instructions allow you to maintain your own local visible git repository  
+*Note* that Spring Tool Suite can import from Github; these instructions allow you instead to maintain your own local visible git repository, which saves commits to the GitHub repository.  
 ```
 mkdir MYREPOSITORY
 cd MYREPOSITORY
