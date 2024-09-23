@@ -1,4 +1,6 @@
-Remember that the EML-CTS project uses Java 8. Here's a sample Docker file for parity-client.
+NOTE:This information applies to the [EML-CTS (Java 11)](https://github.com/EnergyMashupLab/eml-cts/releases/tag/dev-docker-java11-1.0.0) which is the only release using Docker. The Docker Wiki pages are included to help those using Docker deployment of EML-CTS.
+
+Remember that the EML-CTS project uses Java 8 or Java 11. Here's a sample Docker file for parity-client.
 
 ````
 FROM java:8
