@@ -48,8 +48,8 @@ Then test with `echo $JAVA_HOME` to ensure the correct path was inserted.
 
 Test with `echo $PATH` and you should see multiple directory locations separated by a ":", with one of them now being the Java bin directory.
 
-
-<a id="historical-information"></a>Historical Information - Generating a Spring Boot Project
+<a id="historical-information"></a>Historical Information -- Generating a Spring Boot Project
+--------------------- 
 
 **The Generation of a Spring Tool Template is for HISTORICAL INFORMATION only. These steps were used to generate the first version of EML-CTS. There is no need to follow the generation steps if you are cloning EML-CTS**
 
