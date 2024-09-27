@@ -1,5 +1,15 @@
 These are common error messages and likely solutions in case of difficulty running EML-CTS.
 
+## Windows Users receiving LmmSocketClient.java error
+
+### Cause
+* Your program tried to establish a connection to a server, but the connection was refused. 
+* This happens when the server is not accessible to other devices on the same network. Linux/Max users apparently have less restrictions. They handle their network traffic more gracefullly.
+
+### Solution
+* Binding to 192.168.x.x (your network IP) opened communication to the entire local network, allowing other devices or services to connect, thereby solving your connectivity issue.
+
+
 * **java.net.ConnectionException** in LmmSocketClient.java is due to the socket server inside parity-client not responding. Usually this is due to parity-client.jar not starting before eml-cts but might be due to a wrong IP address for binding.
 
 *Solution*: 
