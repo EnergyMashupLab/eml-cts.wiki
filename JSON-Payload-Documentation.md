@@ -13,7 +13,7 @@ The eml-cts (Energy Market Lab - Common Transactive Services) project is a Sprin
 2. **GET Requests**: These requests retrieve current or historical data, supporting clients in making informed trading decisions. For example:
 
     * GET /clientGetStreamQuotes: Retrieves a list of all active streaming quotes, including details like interval pricing, quantities, and timeframes.
-    * GET /clientStreamQuoteStatus/*{id}*: Allows clients to check the status of a specific quote, retrieving metadata about interval pricing updates, trade executions, or pending quantities.
+    * GET /clientStreamQuoteStatus/{*id*}: Allows clients to check the status of a specific quote, retrieving metadata about interval pricing updates, trade executions, or pending quantities.
     * GET /clientHistoricalQuotes: Could be used to pull historical trading data, allowing clients to analyze past quote performance and trends in market demand.
 
 ## Methodology
