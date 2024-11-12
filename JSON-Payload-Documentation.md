@@ -2,7 +2,7 @@
 
 ## Introduction
 
-The eml-cts (Energy Market Lab - Continuous Trading System) project is a Spring Boot-based solution for handling real-time trading operations within the energy sector. It enables clients to interact with an energy trading system that supports complex transactions such as streaming quotes, interval-based pricing, and time-bound expirations. The eml-cts library uses HTTP requests, including POST for creating or modifying resources and GET for retrieving data, to manage data flows between clients and the server.
+The eml-cts (Energy Market Lab - Common Transactive Services) project is a Spring Boot-based solution for handling real-time trading operations within the energy sector. It enables clients to interact with an energy trading system that supports complex transactions such as streaming quotes, interval-based pricing, and time-bound expirations. The eml-cts library uses HTTP requests, including POST for creating or modifying resources and GET for retrieving data, to manage data flows between clients and the server.
 
 ### Key HTTP Requests within eml-cts
 1. **POST Requests**: These are used to initiate or modify specific trading actions. For example:
