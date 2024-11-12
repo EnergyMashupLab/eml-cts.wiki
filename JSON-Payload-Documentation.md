@@ -18,11 +18,11 @@ The eml-cts (Energy Market Lab - Common Transactive Services) project is a Sprin
 
 ## Methodology
 
-### [clientCreatedStreamQuotePayload](#)
+### [ClientCreatedStreamQuotePayload](#)
 
 This class acts akin to a container that holds all the details about a client's request to create a streaming quote. 
 
-The `clientCreatedStreamQuotePayload` class provides the following:
+The `ClientCreatedStreamQuotePayload` class provides the following:
 
 1. **Attributes for Tracking the Quote Information**:
 
