@@ -102,4 +102,135 @@ Post to : http://localhost:8080/...
 * `ctsTenderId`: The specific identifier for the Tender 
 * `streamIntervals`: A list of intervals with `streamIntervalPrice`, `streamIntervalQuantity`, `streamUid` to indicate the price, the quantity, and the unique identifiers.
 * `streamStart` and `bridgeExpireTime`: Objects containing timestamp strings, defining the start and expiration/end times for the quote stream.
-* `intervalDurationInMinutes`: Indicates the duration in minutes for each streaming interval.            
+* `intervalDurationInMinutes`: Indicates the duration in minutes for each streaming interval.
+
+### [ClientManageTickerSubscriptionPayload]()
+
+#### Overview: 
+The `ClientManageTickerSubscriptionPayload` payload is designed for managing ticker subscriptions in the EML-CTS system. It supports various operations such as subscribing to real-time quotes, requesting snapshots of market data, and canceling active subscriptions. This payload format is typically sent between clients and servers in JSON format.
+
+#### Payload Structure Breakdown
+Here’s a detailed explanation of each field in the payload, including its purpose and possible values.
+
+The JSON structure posted to the endpoint includes:
+
+1. info    
+
+```json
+"info": "ClientManageTickerSubscriptionPayload"
+```
+
+* Description: A metadata field indicating the type of payload.
+* Purpose: Helps the receiving system understand what type of operation this payload represents.
+* Value: Always set to `"ClientManageTickerSubscriptionPayload"`.
+
+2. tickerType
+
+```json
+"tickerType": "QUOTES"
+```
+
+* Description: Specifies the type of data the client wants to subscribe to.
+* Purpose: Determines the category of market data requested.
+* Possible Values:
+    * `"QUOTES"`: Real-time market quotes.
+    * (Other values could be supported depending on the system configuration.)
+
+3. marketId
+
+```json
+"marketId": {
+    "value": 1
+}
+```
+
+* Description: An object containing the unique identifier for a specific market.
+* Purpose: Distinguishes the relevant market where subscription actions should be performed.
+* Structure:
+    * `value` (int): A unique integer representing the market ID.
+
+4. segmentId
+
+```json
+"segmentId": 2
+```
+
+* Description: The segment of the market related to the subscription.
+* Purpose: Enables finer market data targeting, such as a specific stock market segment or trading floor.
+* Value:
+    * Any valid integer representing a market segment.
+    * Example: `2` might refer to a stock trading segment.
+
+5. subscriptionActionType
+
+```json
+"subscriptionActionType": "SNAPSHOT_AND_UPDATES"
+```
+
+* Description: Specifies the type of action the client wants to perform concerning the ticker subscription.
+* Purpose: Determines how the system processes the subscription request.
+* Possible Values:
+    * `"SNAPSHOT_AND_UPDATES"`: Requests the current snapshot and real-time updates afterward.
+    * `"SNAPSHOT"`: Requests only the current snapshot with no continuous updates.
+    * `"CANCEL"`: Cancels an active subscription.
+
+6. subscriptionId (Optional)
+
+```json
+"subscriptionId": 0
+```
+
+* Description: A unique identifier representing the subscription being managed.
+* Purpose: Useful when modifying or canceling an existing subscription.
+* Value:
+    * An integer, typically auto-generated or assigned during subscription creation.
+    * Example Scenarios:
+        * `0`: When requesting a new subscription.
+        * Non-zero values when updating or canceling existing subscriptions.
+
+#### Sample Paylod Examples
+
+1. Request a New Subscription: 
+
+```json
+{
+    "info": "ClientManageTickerSubscriptionPayload",
+    "tickerType": "QUOTES",
+    "marketId": { "value": 1 },
+    "segmentId": 2,
+    "subscriptionActionType": "SNAPSHOT_AND_UPDATES",
+    "subscriptionId": 0
+}
+```
+
+Purpose: Requests the latest data and continuous updates from market ID 1, segment 2
+
+2. Request a Snapshot Only:
+
+```json 
+{
+    "info": "ClientManageTickerSubscriptionPayload",
+    "tickerType": "QUOTES",
+    "marketId": { "value": 1 },
+    "segmentId": 2,
+    "subscriptionActionType": "SNAPSHOT",
+    "subscriptionId": 456
+}
+```
+
+Purpose: Retrieves the latest snapshot from market ID 1, segment 2, without updates.
+
+3. Cancel the Subscription:
+
+```json
+{
+    "info": "ClientManageTickerSubscriptionPayload",
+    "tickerType": "QUOTES",
+    "marketId": { "value": 1 },
+    "segmentId": 2,
+    "subscriptionActionType": "CANCEL",
+    "subscriptionId": 41
+}
+```
+
+Purpose: Cancels an active subscription with ID `41` for market ID 1, segment 2.
