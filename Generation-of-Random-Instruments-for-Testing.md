@@ -1,4 +1,9 @@
 Each of these classes generate the specified objects in place and send the objects directly to the TEUA Controller.
+
+To run, in EnergyApplication.java, create a new instance of the needed random class as an argument of CommandLineRunner.
+
+![image](https://github.com/user-attachments/assets/34fa8c31-ff3e-4b51-8757-f923619e7845)
+
 ### RandomCreateClientTender Class
 Generates 50 random ClientCreateTenderPayload objects. 
 
