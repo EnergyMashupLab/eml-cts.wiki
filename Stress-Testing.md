@@ -1,11 +1,11 @@
 # Stress Testing for Energy Mashup Lab
 
 ## Overview
-This project focused on enhancing the **Energy Mashup Lab** by implementing stress testing to evaluate the market system's ability to handle complex transactional structures. Our goal was to test performance and stability by simulating real-world energy market scenarios.
+This project focused on enhancing the **Energy Mashup Lab** by implementing stress testing to evaluate the market system's ability to handle complex transactions. Our goal was to test performance by simulating real-world energy market scenarios.
 
 ### Stress Testing Deliverables
 - **Generated Tender Payloads**: Created 500 randomized tender payloads, including buy and sell orders, stream tenders with intervals, and quote payloads, to mimic diverse energy market activities.
-- **Generated Stream Tender Payloads**: Created 500 randomized Stream tender payloads, including buy and sell orders
+- **Generated Stream Tender Payloads**: Created 500 randomized Stream tender payloads, including stream tenders, buy, and sell orders.
 - **System Analysis**: Stress-tested the system’s matching and fulfillment processes using trace-driven simulations for real-time API validation.
 - **Future-Ready Framework**: Built a robust foundation for analyzing transactional logic with market trace data, ensuring scalability and bottleneck mitigation.
 
