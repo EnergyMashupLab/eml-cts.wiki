@@ -1,6 +1,5 @@
-# Stress Testing for Energy Mashup Lab
 
-## Overview
+# Overview
 This project focused on enhancing the **Energy Mashup Lab** by implementing stress testing to evaluate the market system's ability to handle complex transactions. Our goal was to test performance by simulating real-world energy market scenarios.
 
 ### Stress Testing Deliverables
@@ -12,7 +11,7 @@ This project focused on enhancing the **Energy Mashup Lab** by implementing stre
 ### Impact
 The stress testing provided critical insights into the order-book system's performance, identifying potential weaknesses while future-proofing the market simulation for complex real-world use cases.
 
-## Results Analysis: Matched vs. Unmatched Tenders
+# Results Analysis: Matched vs. Unmatched Tenders
 
 ---
 
