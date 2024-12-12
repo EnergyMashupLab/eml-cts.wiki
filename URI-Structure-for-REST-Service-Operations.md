@@ -37,8 +37,8 @@ Certain payloads are created in the market integration code; in the current rele
 |/teua/{id}/createTransaction	| POST	| EiCreateTransaction	| EiCreatedTransaction
 |/teua/{id}/clientCreateTender	| POST	| ClientCreateTender	| ClientCreatedTender
 |/teua/{id}/party	| GET	|	| ActorId
-|/teua/{id}/clientCreateQuote | POST | EiCreateQuotePayload | EiCreateQuotePayload
-|/teua/{id}/clientAcceptQuote | POST | EiCreateQuotePayload | EiCreatedQuotePayload
+|/teua/{id}/clientCreateQuote | POST | ClientCreateQuotePayload | ClientCreatedQuotePayload
+|/teua/{id}/clientAcceptQuote | POST | ClientAcceptQuotePayload | ClientAcceptedQuotePayload
 
 ##### Client Integration Services
 | URI	| Operation | RequestBody	| ResponseBody	|
