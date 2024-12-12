@@ -234,3 +234,55 @@ Purpose: Retrieves the latest snapshot from market ID 1, segment 2, without upda
 ```
 
 Purpose: Cancels an active subscription with ID `41` for market ID 1, segment 2.
+
+### [ClientCreateQuote Payload]()
+
+#### Overview:
+The `ClientCreateQuotePayload` class defines a payload structure used within the Energy Mashup Lab's Common Transactive Services (EML-CTS) for creating quotes. This payload is part of a system designed for handling tenders, including interval and stream tenders, following the latest standards as of September 2024.
+
+The class includes attributes necessary for representing a client quote in the trading system, including details about the transaction side, quantity, price, and associated time intervals.
+
+#### Payload Structure Breakdown
+Here’s a detailed explanation of each field in the payload, including its purpose and possible values.
+
+1. `info`    
+    * A descriptor string
+    * Default value: `ClientCreateTenderPayload` 
+
+2. `side`
+    * Indicate whether the quote is a buy or sell operation
+    * Values: `BUY` or `SELL`
+
+3. `quantity`
+    * The amount of quoted resource
+
+4. `price`
+    * The proposed price for quantity
+
+5. `ctsTenderId`
+    * Represents the duration and start time of the tender's activity
+
+6. `bridgeExpireTime`
+    * Indicates the expiration time for the tender
+    * Defaults to `null` unless set
+
+### [ClientAcceptQuote Payload]()
+The ClientAcceptQuotePayload class represents a payload used within the Energy Mashup Lab - Common Transactive Services (EML-CTS) for accepting a previously created quote. This payload is used when a client agrees to the terms of a specific quote within the transactive system.
+
+The class encapsulates essential data required to accept a quote, such as the referenced quote ID, the agreed quantity, and the price. It supports JSON serialization and deserialization for seamless integration with the REST API.
+
+#### Payload Structure Breakdown
+Here’s a detailed explanation of each field in the payload, including its purpose and possible values.
+
+1. `info`
+    * A descriptor string for the payload, usded for logging and debugging
+    * Default value: `ClientAcceptQuotePayload`
+
+2. `quantity`
+    * The agreed amount of the resource to be exchanged 
+
+3. `price`
+    * The agreed price for the specified quantity
+
+4. `referenceQuoteId`
+    * A unique identifier for the quote being accepted
