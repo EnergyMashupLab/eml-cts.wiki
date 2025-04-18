@@ -7,10 +7,10 @@ Understanding the Code
   * [Time in CTS](Time-in-Cts)
   * [UML and Java Classes](https://github.com/EnergyMashupLab/eml-cts/wiki/UML-and-Java-Classes) 
   * [Simple Binary Encoding (SBE)](https://github.com/EnergyMashupLab/eml-cts/wiki/Simple-Binary-Encoding-(SBE))
-  * [Auction Market](https://github.com/EnergyMashupLab/eml-cts/wiki/Auction-Market)
   * [SBE Quick Guide](https://github.com/EnergyMashupLab/eml-cts/wiki/SBE-Quick-Guide)
   * [Web Services](https://github.com/EnergyMashupLab/eml-cts/wiki/Controller-and-Model-Class-for-Restful-Web-Services)
   * [Stress Testing](https://github.com/EnergyMashupLab/eml-cts/wiki/Stress-Testing)
+  * [Auction Market](https://github.com/EnergyMashupLab/eml-cts/wiki/Auction-Market)
 
 Building and Running the Project 
   * [Setup Run and Drive - with YouTube videos](https://github.com/EnergyMashupLab/eml-cts/wiki/EML-CTS-Setup,-Run,-and-Drive)
