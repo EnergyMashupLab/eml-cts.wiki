@@ -24,3 +24,6 @@ Options exist to specify number of quote create requests and stream intervals ge
 Generates 50 random ClientAcceptQuotePayload objects. 
 
 Because the Quote IDs of quote accepts generated must match the Quote IDs of quote create requests, which are not known by this generator, this class is currently useless.
+
+### GeneratePostmanCollection
+Generates a postman collection with 100 random tenders. The segmentID is set to 2 by default, signifying that the tenders go to the auction market.
