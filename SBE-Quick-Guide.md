@@ -43,7 +43,7 @@ SBE is designed by FIX Trading company, which is industry standard trading proto
     message and [message header encoder](https://github.com/EnergyMashupLab/eml-cts/tree/dev-sbe_implementation/complete/src/main/java/org/theenergymashuplab/cts/sbe) to encode all the attributes of the
     message into a single SBE message.
 
--   To decode we use unsafebuffer to wrap the message into [payloaddecoder](https://github.com/EnergyMashupLab/eml-cts/tree/dev-sbe_implementation/complete/src/main/java/org/theenergymashuplab/cts/sbe) and extract the message.
+-   To decode we use unsafebuffer to wrap the message into [payload decoder](https://github.com/EnergyMashupLab/eml-cts/tree/dev-sbe_implementation/complete/src/main/java/org/theenergymashuplab/cts/sbe) and extract the message.
 
 -   Further we get each value of the payload decoder and create transaction
     payload.
@@ -52,16 +52,16 @@ SBE is designed by FIX Trading company, which is industry standard trading proto
 <a id="sbe-defined"> </a> How SBE is defined:<br>
 =======================
 
--   TEUA creates a tender by updating [EiCreateTenderPayload.java](https://github.com/EnergyMashupLab/eml-cts/blob/dev-sbe/complete/src/main/java/org/theenergymashuplab/cts/controller/payloads/EiCreatedTenderPayload.java)
+-   TEUA creates a tender by updating [EiCreateTenderPayload.java](https://github.com/EnergyMashupLab/eml-cts/blob/dev-sbe_implementation/complete/src/main/java/org/theenergymashuplab/cts/controller/payloads/EiCreateTenderPayload.java)
 
--   Encode method in [TeuaRestController.java](https://github.com/EnergyMashupLab/eml-cts/blob/dev-sbe/complete/src/main/java/org/theenergymashuplab/cts/controller/TeuaRestController.java) tries to encode the message using
+-   Encode method in [TeuaRestController.java](https://github.com/EnergyMashupLab/eml-cts/blob/dev-sbe_implementation/complete/src/main/java/org/theenergymashuplab/cts/controller/TeuaRestController.java) tries to encode the message using
     byte buffers and sent it using resttemplate which is received at
-    [LmaRestcontroller.java](https://github.com/EnergyMashupLab/eml-cts/tree/dev-sbe/complete/src/main/java/org/theenergymashuplab/cts/controller)
+    [LmaRestcontroller.java](https://github.com/EnergyMashupLab/eml-cts/blob/dev-sbe_implementation/complete/src/main/java/org/theenergymashuplab/cts/controller/LmaRestController.java)
 
 -   This SBE message is decoded at lmaRestcontroller using SBE Decoder method.
 
 -   SBE message is encoded at LmaRestController.java and sent to
-    [LmeRestController.java](https://github.com/EnergyMashupLab/eml-cts/blob/dev-sbe/complete/src/main/java/org/theenergymashuplab/cts/controller/LmeRestController.java) by using [EiCreateTenderPayload.java](https://github.com/EnergyMashupLab/eml-cts/blob/dev-sbe/complete/src/main/java/org/theenergymashuplab/cts/controller/payloads/EiCreatedTenderPayload.java)
+    [LmeRestController.java](https://github.com/EnergyMashupLab/eml-cts/blob/dev-sbe_implementation/complete/src/main/java/org/theenergymashuplab/cts/controller/LmeRestController.java) by using [EiCreateTenderPayload.java](https://github.com/EnergyMashupLab/eml-cts/blob/dev-sbe_implementation/complete/src/main/java/org/theenergymashuplab/cts/controller/payloads/EiCreateTenderPayload.java)
 
 -   This communication between TEUA and LMA is performed using resttemplate And
     the following flow Chart illustrates how SBE works.
