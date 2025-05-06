@@ -27,7 +27,7 @@ SBE is designed by FIX Trading company, which is industry standard trading proto
 
 ![](https://github.com/EnergyMashupLab/eml-cts/blob/ccec08bb68194f47e50ab2ddf4aaa13fcd62480f/complete/docs/pictures/SBE_dependency_Config.png)
 
--   [Refer](https://github.com/real-logic/simple-binary-encoding/wiki/Sbe-Tool-Maven) how to add plugins in maven project.
+-   [how to add plugins in maven project.](https://github.com/real-logic/simple-binary-encoding/wiki/Sbe-Tool-Maven) 
 
 
 <a id="sbe-works"></a> How SBE works?
@@ -37,15 +37,15 @@ SBE is designed by FIX Trading company, which is industry standard trading proto
     file.
 
 -   SBE message schema contains the structure of the SBE message and defines all
-    the possible attributes [Marketpayloads-sbe.xml](https://github.com/EnergyMashupLab/eml-cts/blob/dev-sbe/complete/src/main/resources/MarketPayloads-sbe.xml)
+    the possible attributes [CTS-Base-sbe.xml](https://github.com/EnergyMashupLab/eml-cts/blob/dev-sbe_implementation/complete/src/main/resources/CTS-Base-sbe.xml)
 
 -   We define the encode method, in which we use an unsafe buffer to encode the
-    message and [message header encoder](https://github.com/EnergyMashupLab/eml-cts/tree/dev-sbe/complete/src/main/java/org/theenergymashuplab/cts/sbe) to encode all the attributes of the
+    message and [message header encoder](https://github.com/EnergyMashupLab/eml-cts/tree/dev-sbe_implementation/complete/src/main/java/org/theenergymashuplab/cts/sbe) to encode all the attributes of the
     message into a single SBE message.
 
--   To decode we use unsafebuffer to wrap the message into [payloaddecoder](https://github.com/EnergyMashupLab/eml-cts/tree/dev-sbe/complete/src/main/java/org/theenergymashuplab/cts/sbe) and extract the message.
+-   To decode we use unsafebuffer to wrap the message into [payloaddecoder](https://github.com/EnergyMashupLab/eml-cts/tree/dev-sbe_implementation/complete/src/main/java/org/theenergymashuplab/cts/sbe) and extract the message.
 
--   Further we get each value of the payloaddecoder and create transaction
+-   Further we get each value of the payload decoder and create transaction
     payload.
 
 
