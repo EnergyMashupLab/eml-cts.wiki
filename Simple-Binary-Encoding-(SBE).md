@@ -5,7 +5,7 @@
 
 **Step 2:  Running the SbeTool**
 * Find and download the appropriate XML schema for use in running the SbeTool.
-Link to SBE message schema for communication between the LMM and the Matching Engine: [MarketSbePayloads.xml](eml-cts/blob/dev-sbe_implementation/complete/src/main/resources/CTS-Base-sbe.xml).
+Link to SBE message schema for communication between the LMM and the Matching Engine: [MarketSbePayloads.xml](https://github.com/EnergyMashupLab/eml-cts/blob/dev-sbe_implementation/complete/src/main/resources/CTS-Base-sbe.xml).
 * (SBE uses an XML schema to specify messages, headers, and other elements. The system is typed and users can create new types from primitives. An example schema can be found [here](https://github.com/real-logic/simple-binary-encoding/blob/master/sbe-samples/src/main/resources/example-schema.xml)).
 * Command:<br/>
 $ java -jar sbe-all-1.20.3.jar MarketSbePayloads.xml
