@@ -1,7 +1,7 @@
 **Step 1: SbeTool documentation & helpful information**
 * SBE version: v1-0-STANDARD.
-* real-logic simple-binary-encoding github: [Link](https://github.com/real-logic/simple-binary-encoding).
-* real-logic SBE tool: [Link](https://search.maven.org/artifact/uk.co.real-logic/sbe-tool/1.20.3/pom) The SBE tool is a command line utility that can be used to generate codecs and validate message declaration schemas. The tool is written in Java and can run as an executable JAR file.
+* [real-logic simple-binary-encoding github:](https://github.com/real-logic/simple-binary-encoding).
+* [real-logic SBE tool:](https://search.maven.org/artifact/uk.co.real-logic/sbe-tool/1.20.3/pom) The SBE tool is a command line utility that can be used to generate codecs and validate message declaration schemas. The tool is written in Java and can run as an executable JAR file.
 
 **Step 2:  Running the SbeTool**
 * Find and download the appropriate XML schema for use in running the SbeTool.
@@ -24,9 +24,9 @@ $ java -jar sbe-all-1.20.3.jar MarketSbePayloads.xml
 * In Linux, the command hexdump can be used.
  
 **Other SBE links:**
-* real-logic simple-binary-encoding examples: [Link](https://github.com/real-logic/simple-binary-encoding/tree/master/sbe-samples/src/main/java/uk/co/real_logic/sbe/examples).
-* Simple-binary-encoding: [Link](https://www.javacodegeeks.com/2014/05/simple-binary-encoding.html).
-* 5 Simple Binary Encoding gotchas: [Link](https://medium.com/@tommyqq/5-simple-binary-encoding-gotchas-83d77de7bf4f).
+* [real-logic simple-binary-encoding examples:](https://github.com/real-logic/simple-binary-encoding/tree/master/sbe-samples/src/main/java/uk/co/real_logic/sbe/examples).
+* [Simple-binary-encoding:](https://www.javacodegeeks.com/2014/05/simple-binary-encoding.html).
+* [5 Simple Binary Encoding gotchas:](https://medium.com/@tommyqq/5-simple-binary-encoding-gotchas-83d77de7bf4f).
 
 
 
