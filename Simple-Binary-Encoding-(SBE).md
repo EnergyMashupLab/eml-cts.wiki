@@ -12,7 +12,7 @@ $ java -jar sbe-all-1.20.3.jar MarketSbePayloads.xml
 
 **Step 3: SbeTool Output**
 * Running the SbeTool will create the appropriate Java source files. These files represent the types and messages declared in the schema.
-* You may also find the generated files in [here](eml-cts/complete/src/main/resources/baseline/).
+* You may also find the generated files in [here](dev-sbe_implementation/complete/src/main/java/org/theenergymashuplab/cts/generated_files).
 
 **Step 4: Baseline Package Error Handling**
 * Warning: You may encounter errors related to the package declaration. One of the fist lines in each of the generated files is the baseline package declaration: package baseline;
