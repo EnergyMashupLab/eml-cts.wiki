@@ -90,7 +90,7 @@ SBE is designed by FIX Trading company, which is industry standard trading proto
 * Validation of SBE messages is performed at every hop from creating a tender to finding a match and responding back with match id.
 We can achieve this by printing the message at every hop before encoding the message and after decoding the message.
 
-* To print the message we use toString method in payloads classes [under controllers.](https://github.com/EnergyMashupLab/eml-cts/tree/dev-sbe/complete/src/main/java/org/theenergymashuplab/cts/controller)
+* To print the message we use toString method in payloads classes [under controllers.](https://github.com/EnergyMashupLab/eml-cts/tree/dev-sbe_implementation/complete/src/main/java/org/theenergymashuplab/cts/controller)
 
 * This will help us to track the message at every step, sample snapshot as follows.
 
