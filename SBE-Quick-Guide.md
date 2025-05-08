@@ -98,8 +98,20 @@ We can achieve this by printing the message at every hop before encoding the mes
 
 * Now if we cross verify we can validate the message at the encoder end. and the decoder end to validate the message.
 
+
 ![](https://github.com/EnergyMashupLab/eml-cts/blob/ccec08bb68194f47e50ab2ddf4aaa13fcd62480f/complete/docs/pictures/SBE_Validation_2.png)
 
+* Using the example of EiCreateTenderPayload, we can use the SBE-generated toString() method to interpret the raw ByteBuffer into a human-readable format. We can then compare this against the toString() output of the original Java payload object to verify that the encoding and decoding processes preserve data integrity.
+
+![](https://github.com/EnergyMashupLab/eml-cts/blob/dev-sbe-v2.0/complete/docs/pictures/printablepayload.png)
+
+* This hex dump and decoded layout represent a serialized `EiCreateTenderPayload` message using SBE. Each field is mapped to its byte range and decoded value, verifying that the encoded buffer matches the expected payload structure. The expiration time and interval timestamps confirm proper Instant encoding, while fields like `side`, `quantity`, and `price` demonstrate that numeric and enum types are correctly represented. The `Full Raw Buffer` shows the actual bytes transmitted over the wire. This output can be used to visually validate correctness of the encoding process at a low level.
+
+![](https://github.com/EnergyMashupLab/eml-cts/blob/dev-sbe-v2.0/complete/docs/pictures/bytesanalyzed.png)
+
+<a id="evaluation"> </a> Evaluation of SBE:
+==========================
+* We benchmarked EiCreateTenderPayload using both JSON and Simple Binary Encoding (SBE). SBE completed 1 million operations in 190.99ms (0.19µs/op), while JSON took 6635.37ms (6.64µs/op)—showing SBE is nearly 35x faster. These results validate our SBE encoder/decoder implementation, highlighting major improvements in speed, memory efficiency, and suitability for high-performance energy market messaging in EML-CTS.
 
 <a id="references"> </a> Few useful references:
 ===================================
