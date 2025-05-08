@@ -1,4 +1,4 @@
-**Step 1: SbeTool documentation & helpful information**
+# **Step 1: SbeTool documentation & helpful information**
 * SBE version: v1-0-STANDARD.
 * [real-logic simple-binary-encoding github:](https://github.com/real-logic/simple-binary-encoding).
 * [real-logic SBE tool:](https://search.maven.org/artifact/uk.co.real-logic/sbe-tool/1.20.3/pom) The SBE tool is a command line utility that can be used to generate codecs and validate message declaration schemas. The tool is written in Java and can run as an executable JAR file.
@@ -28,19 +28,21 @@ $ java -jar sbe-all-1.20.3.jar MarketSbePayloads.xml
 * [Simple-binary-encoding:](https://www.javacodegeeks.com/2014/05/simple-binary-encoding.html).
 * [5 Simple Binary Encoding gotchas:](https://medium.com/@tommyqq/5-simple-binary-encoding-gotchas-83d77de7bf4f).
 
-##<a id="difficulty"></a>Difficuly with SBE and EML-CTS
+# Difficuly with SBE and EML-CTS
 * Variable String Encoding
 An issue was identified and resolved involving how varStringEncoding is used within SBE schemas, particularly in relation to the EiResponseType composite and its responseDescription field.
 
-##Background:
+## Background:
 String encoding was previously broken, resulting in corrupted bytes during serialization. To work around this, manual byte offset placement was required, as the SBE-Tool did not generate a method to handle string encoding for varStringEncoding fields.
 
-##Root Cause:
+## Root Cause:
 The SBE schema itself was the source of the problem. Specifically, the line:
 
-<ref name="responseDescription" type="varStringEncoding"/>
+`<ref name="responseDescription" type="varStringEncoding"/>`
 
 * Incorrect Composite Field Declaration:
+
+```
 <composite name="EiResponseType" description="See EiResponseType.java">
     <ref name="createdDateTime" type="Instant" />
     <ref name="inResponseTo" type="RefIdType" />
@@ -48,17 +50,17 @@ The SBE schema itself was the source of the problem. Specifically, the line:
     <ref name="responseDescription" type="varStringEncoding"/>
     <ref name="responseDetail" type="ResponseDetailType" />
 </composite>
+```
 
 
 Although this compiles without error, it does not result in a usable method for encoding strings. The SBE-Tool does not interpret <ref> as defining a varStringEncoding; instead, it expects the field to be defined with a <data> tag. The correct line should be:
-```xml
-<data name="responseDescription" type="varStringEncoding" id="x"/>
-```xml
+`<data name="responseDescription" type="varStringEncoding" id="x"/>`
+
 Constraint:
 However, <data> fields cannot be placed inside a <composite> such as EiResponseType. They must instead be defined within a <message> like EiCreatedTenderPayload. As a result, the schema must be updated to move the responseDescription field out of the composite and directly under the parent message. This change affects only the field's location in the byte buffer—it has no functional consequence. The field is still correctly mapped back to the payload object.
 
 * Correct schema placement:
-```xml
+```
 <sbe:message name="EiCreatedTenderPayload" id="6" description="See EiCreatedTenderPayload.java">
     <field name="counterPartyId" id="1" type="ActorIdType"/>
     <field name="inResponseTo" id="2" type="RefIdType"/>
@@ -68,20 +70,18 @@ However, <data> fields cannot be placed inside a <composite> such as EiResponseT
     <field name="tenderId" id="6" type="TenderIdType"/>
     <data  name="responseDescription" id="7" type="varStringEncoding"/>
 </sbe:message>
-```xml
-
-##Open Questions and Considerations:
+```
+## Open Questions and Considerations:
 
 Should the <ref> to responseDescription remain in the composite? It serves no purpose under the new design but does not interfere if left in place.
 
 Any <message> that uses a <composite> containing a varStringEncoding field must define that field independently under the <message>. For example, if a payload includes response, it must also explicitly define responseDescription. Is this approach sustainable or considered best practice?
 
 There are schema limitations when using <data>: all <data> fields must appear at the end of the message definition. This is required because variable-length data should be located last in the byte buffer for optimal alignment. An example can be seen in EiManagedTickerSubscriptionPayload, where the multicastListenReference field is defined as:
-```xml
-<data name="multicastListenReference" type="varStringEncoding" id="2"/>
-```xml
 
-```xml
+`<data name="multicastListenReference" type="varStringEncoding" id="2"/>`
+
+```
 <sbe:message name="EiManagedTickerSubscriptionPayload" id="10" description="See EiManagedTickerSubscriptionPayload.java">
     <field name="tickerType" id="1" type="TickerType"/>
     <field name="response" id="3" type="EiResponseType" />
