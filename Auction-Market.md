@@ -6,11 +6,7 @@ For more information about the type of auction market, see https://en.wikipedia.
 
 ## How it works
 The implementation allows for listings from both buyers and sellers. Orders are submitted as tenders using payloads.
-Specifically, these are done through payload classes:
-* ClientTender
-* ClientStreamTender
-* ClientQuote
-* ClientStreamQuote
+When a `ClientCreateTender` payload is sent with `segmentId=2`, the tender is forwarded to the auction market.
 
 Each payload for tenders contains info such as which side (buy/sell), tenderId, quantity, price, streamInterval (for stream tenders), etc.
 
@@ -19,7 +15,7 @@ For more information, see [JSON Payload Documentation](https://github.com/Energy
 ## Testing
 ### RandomClasses
 For internal testing, the market uses randomized testing tools using classes within the application. These RandomCreate classes generate JSON payloads. These JSON payloads are used for stress testing with large amounts of payloads and testing backend logic.
-### Postman
+### Postman Collection Generator
 A class that generates a postman collection that contains 100 randomized tender requests is also included.
 This allows for testing of the REST API endpoints using postman.
 
