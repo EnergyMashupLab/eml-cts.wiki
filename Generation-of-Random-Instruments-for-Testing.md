@@ -26,4 +26,4 @@ Generates 50 random ClientAcceptQuotePayload objects.
 Because the Quote IDs of quote accepts generated must match the Quote IDs of quote create requests, which are not known by this generator, this class is currently useless.
 
 ### GeneratePostmanCollection
-Generates a postman collection with 100 random tenders. The segmentID is set to 2 by default, signifying that the tenders go to the auction market.
+Run this java file directly. Generates a postman collection with 100 random tenders at path `eml-cts/complete/src/main/resources/Generated_Postman_Collection.json`. The segmentID is set to 2 by default, signifying that the tenders go to the auction market.
