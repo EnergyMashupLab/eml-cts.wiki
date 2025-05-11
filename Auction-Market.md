@@ -24,4 +24,4 @@ This allows for testing of the REST API endpoints using postman.
 For more information, see [Generation of Random Instruments for Testing](https://github.com/EnergyMashupLab/eml-cts/wiki/Generation-of-Random-Instruments-for-Testing)
 
 ## Some Issues
-The auction market clearing function clears every single instrument in the market. Functionality to clear a specific instrument will have to be added.
+The auction market clearing function clears every single instrument in the market. Functionality to clear a specific instrument still has to be added.
