@@ -5,6 +5,8 @@ The EML-CTS Auction Market is a decentralized, standards-compliant transactive e
 For more information about the type of auction market, see https://en.wikipedia.org/wiki/Double_auction
 
 ## How it works
+To facilitate this implementation, we decided to use the `segmentId` field of a tender to determine which market type it should be processed by. For `segmentId=1`, tenders go to the traditional order book market. For `segmentId=2`, tenders go to this auction market implementation. Quotes are separate from tenders, and get sent to the quote driven market regardless of segmentId.
+
 The implementation allows for listings from both buyers and sellers. Orders are submitted as tenders using payloads.
 When a `ClientCreateTender` payload is sent with `segmentId=2`, the tender is forwarded to the auction market.
 
@@ -21,3 +23,5 @@ This allows for testing of the REST API endpoints using postman.
 
 For more information, see [Generation of Random Instruments for Testing](https://github.com/EnergyMashupLab/eml-cts/wiki/Generation-of-Random-Instruments-for-Testing)
 
+## Some Issues
+The auction market clearing function clears every single instrument in the market. Functionality to clear a specific instrument will have to be added.
